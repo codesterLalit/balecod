@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "benfords-checker"
+version = "0.1.0"
+description = ""
+authors = ["lalit <laalit.sunaar@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.10"
+streamlit = "^1.44.1"
+pandas = "^2.2.3"
+matplotlib = "^3.10.1"
+python-docx = "^1.1.2"
+openpyxl = "^3.1.5"
+pymupdf = "^1.25.5"
+numpy = "^2.2.4"
+scipy = "^1.15.2"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
