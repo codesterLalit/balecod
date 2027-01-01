@@ -1,246 +1,261 @@
-import streamlit as st
-import pandas as pd
-import numpy as np
-import matplotlib.pyplot as plt
-import fitz
-import docx
 import re
-from io import BytesIO
-from scipy.stats import chisquare, ks_2samp
 
-st.set_page_config(page_title="Benford's Law Checker", layout="centered")
+import matplotlib.pyplot as plt
+import pandas as pd
+import streamlit as st
 
-st.title("📊 Benford's Law Compliance Checker")
-st.write("Choose to either **upload a file** or **paste text** below to analyze number patterns with **Benford's Law**.")
+from audit import benford
+from audit.parsing import (
+    LedgerError, amounts_from_text, guess_columns, load_csv, load_xlsx, parse_amount,
+    prepare_ledger, sheet_names, text_from_docx, text_from_pdf,
+)
+from audit.scoring import review, to_csv, vendor_benford
+from sample_data import make_sample
 
-input_mode = st.radio("Select Input Method:", ["📁 Upload a File", "📝 Paste Text"])
+st.set_page_config(page_title="Ledger review", page_icon="🔎", layout="wide")
 
-uploaded_file = None
-pasted_text = ""
+DECIMALS = {"1,234.56 (point)": ".", "1.234,56 (comma)": ","}
+NOT_MAPPED = "(none)"
 
-if input_mode == "📁 Upload a File":
-    uploaded_file = st.file_uploader("Upload PDF, Word, Excel or CSV", type=["pdf", "docx", "xlsx", "csv"])
-elif input_mode == "📝 Paste Text":
-    pasted_text = st.text_area("Paste your text here", height=200)
 
-def extract_numbers_from_text(text):
-    return [int(match) for match in re.findall(r'\b\d+\b', text)]
-
-def extract_from_pdf(file):
-    text = ""
-    with fitz.open(stream=file.read(), filetype="pdf") as doc:
-        for page in doc:
-            text += page.get_text()
-    return extract_numbers_from_text(text)
-
-def extract_from_docx(file):
-    doc = docx.Document(file)
-    text = "\n".join(p.text for p in doc.paragraphs)
-    return extract_numbers_from_text(text)
-
-def extract_from_excel(file):
-    xls = pd.ExcelFile(file)
-    numbers = []
-    for sheet_name in xls.sheet_names:
-        df = xls.parse(sheet_name)
-        df_numeric = df.select_dtypes(include=[np.number])
-        numbers.extend(df_numeric.stack().dropna().astype(int).tolist())
-    return numbers
-
-def extract_from_csv(file):
-    df = pd.read_csv(file)
-    numbers = []
-    df_numeric = df.select_dtypes(include=[np.number])
-    numbers.extend(df_numeric.stack().dropna().astype(int).tolist())
-    return numbers
-
-def benford_distribution():
-    return [np.log10(1 + 1/d) for d in range(1, 10)]
-
-def leading_digit_analysis(numbers):
-    digits = [int(str(abs(num))[0]) for num in numbers if num != 0]
-    digit_counts = pd.Series(digits).value_counts().sort_index()
-    total = digit_counts.sum()
-    digit_frequencies = digit_counts / total
-    return digit_frequencies, digit_counts
-
-def calculate_benford_deviation(observed, expected):
-    mad = np.mean([abs(observed.get(d,0) - expected[d-1]) for d in range(1,10)])
-    return mad
-
-def calculate_confidence_estimate(mad, p_value, ks_p):
-    if mad < 0.015:
-        base_confidence = 75
-    elif mad < 0.03:
-        base_confidence = 50
-    else:
-        base_confidence = 25
-    
-    p_value_adjustment = 0
-    if p_value < 0.01 and ks_p < 0.01:
-        p_value_adjustment = -15
-    elif p_value > 0.1 and ks_p > 0.1:
-        p_value_adjustment = 15
-    
-    return min(max(base_confidence + p_value_adjustment, 5), 95)
-
-def get_confidence_interpretation(confidence):
-    if confidence >= 70:
-        return ("High confidence this is original/natural data following Benford's Law.", "success")
-    elif confidence >= 40:
-        return ("Results are inconclusive. Some aspects follow Benford's Law while others deviate.", "warning")
-    else:
-        return ("Data shows significant deviation from Benford's Law, suggesting potential manipulation or naturally non-conforming data.", "error")
-
-def plot_benford_comparison(observed, expected, mad, confidence):
-    fig, ax = plt.subplots(figsize=(10,6))
-    width = 0.35
-    digits = range(1,10)
-    
-    ax.bar([d - width/2 for d in digits], expected, width, 
-           label='Benford', color='gray', alpha=0.7)
-    ax.bar([d + width/2 for d in digits], [observed.get(d,0) for d in digits], width,
-           label='Your Data', color='teal', alpha=0.7)
-    
-    for d in digits:
-        diff = observed.get(d,0) - expected[d-1]
-        if abs(diff) > 0.02:
-            ax.annotate(f"{diff:+.3f}", xy=(d, max(observed.get(d,0), expected[d-1])), 
-                        ha='center', va='bottom', color='red')
-    
-    ax.set_xticks(digits)
-    ax.set_xlabel("Leading Digit")
-    ax.set_ylabel("Frequency")
-    ax.set_title(f"Benford's Law Analysis (MAD: {mad:.4f})")
-    ax.legend()
-    
-    if confidence >= 70:
-        confidence_text = f"Confidence estimate: {confidence}% likely original data"
-        text_color = 'green'
-    elif confidence >= 40:
-        confidence_text = f"Confidence estimate: {confidence}% (inconclusive)"
-        text_color = 'orange'
-    else:
-        confidence_text = f"Confidence estimate: {confidence}% likely manipulated/non-conforming data"
-        text_color = 'red'
-    
-    plt.figtext(0.5, 0.01, confidence_text, ha="center", fontsize=12, 
-                bbox={"facecolor":"white", "alpha":0.5, "pad":5}, color=text_color)
-    
+def plot_benford_comparison(result):
+    fig, ax = plt.subplots(figsize=(8, 3.5))
+    width = 0.38
+    ax.bar([d - width / 2 for d in benford.DIGITS], result.expected, width, label="Expected (Benford)", color="#9aa0a6")
+    ax.bar([d + width / 2 for d in benford.DIGITS], result.observed, width, label="Your data", color="#00796b")
+    ax.set_xticks(list(benford.DIGITS))
+    ax.set_xlabel("First digit")
+    ax.set_ylabel("Share of amounts")
+    ax.yaxis.set_major_formatter(lambda y, _: f"{y:.0%}")
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.legend(frameon=False)
+    fig.tight_layout()
     return fig
 
-numbers = []
 
+def show_benford(result):
+    if result.verdict == benford.INSUFFICIENT:
+        st.info(
+            f"Not enough data: {result.n:,} non-zero amounts, and at least {benford.MIN_SAMPLE} are needed. "
+            "With fewer, even normal data often looks unusual."
+        )
+        return
+    if result.narrow:
+        st.warning(
+            "Most of these amounts cover less than two powers of ten (for example 100 to 9,999), "
+            "so Benford's law may not apply and a difference here may mean nothing."
+        )
+    if result.verdict == benford.DEVIATES:
+        digits = ", ".join(map(str, result.over_digits))
+        st.warning(
+            "First digits differ from the Benford pattern."
+            + (f" More common than expected: {digits}." if digits else "")
+            + " There are many ordinary causes, such as fixed prices or spending limits."
+        )
+    else:
+        st.success("No notable difference from the Benford pattern. This does not prove the data is correct.")
+    fig = plot_benford_comparison(result)
+    st.pyplot(fig)
+    plt.close(fig)
+    with st.expander("Statistics"):
+        st.write(
+            f"Amounts tested: {result.n:,}. Mean absolute deviation (MAD): {result.mad:.4f} "
+            f"({result.band.lower()}). Chi-square p-value: {result.p_value:.4f}."
+        )
+        st.caption(
+            f"A difference is reported only when MAD is above {benford.NONCONFORMITY} "
+            f"and the p-value is below {benford.MAX_P_VALUE}."
+        )
+        st.dataframe(
+            pd.DataFrame({
+                "First digit": list(benford.DIGITS),
+                "Count": result.counts,
+                "Observed": [f"{x:.1%}" for x in result.observed],
+                "Expected": [f"{x:.1%}" for x in result.expected],
+            }),
+            hide_index=True,
+        )
+
+
+def choose_ledger():
+    """Return (table, is_sample) or None."""
+    source = st.radio("Ledger", ["Upload a file", "Try sample data"], horizontal=True)
+    if source == "Try sample data":
+        st.caption("1,206 invented transactions with known problems planted in them.")
+        return load_csv(make_sample.PATH.read_bytes()), True
+    upload = st.file_uploader("CSV or Excel (.xlsx), with column names in the first row", type=["csv", "xlsx"])
+    st.caption(
+        "Files are kept in memory, not saved, and not sent to other services. "
+        "Processing happens on the computer running this app."
+    )
+    if upload is None:
+        return None
+    data = upload.getvalue()
+    if upload.name.lower().endswith(".csv"):
+        return load_csv(data), False
+    sheets = sheet_names(data)
+    sheet = st.selectbox("Sheet", sheets) if len(sheets) > 1 else sheets[0]
+    return load_xlsx(data, sheet), False
+
+
+def choose_columns(table):
+    guesses = guess_columns(table.columns)
+    names = list(table.columns)
+    mapping = {}
+    labels = {"amount": "Amount", "vendor": "Vendor or payee", "date": "Date", "invoice": "Invoice number"}
+    for box, (field, label) in zip(st.columns(4), labels.items()):
+        options = names if field == "amount" else [NOT_MAPPED, *names]
+        index = options.index(guesses[field]) if guesses[field] else 0
+        choice = box.selectbox(label, options, index=index, key=f"map_{field}_{'|'.join(names)}")
+        mapping[field] = None if choice == NOT_MAPPED else choice
+    if guesses["amount"] is None:
+        st.warning("No column looked like an amount, so please check that choice.")
+    return mapping
+
+
+def choose_settings(is_sample):
+    with st.expander("Settings", expanded=True):
+        a, b, c = st.columns(3)
+        decimal = DECIMALS[a.selectbox("Number format", list(DECIMALS))]
+        day_first = a.selectbox("Dates like 03/04/2025 are", ["Month first", "Day first"]) == "Day first"
+        raw_limits = b.text_input(
+            "Approval limits", value=str(make_sample.APPROVAL_LIMIT) if is_sample else "",
+            placeholder="5000; 10000", help="Separate several limits with a semicolon.",
+            key=f"limits_{is_sample}",
+        )
+        margin = b.number_input("Flag amounts within this % below a limit", 1, 50, 5)
+        days = c.number_input("Repeat payments within (days)", 0, 60, 7)
+        multiple = c.number_input("Round amounts: multiples of", 10, 1_000_000, 1000)
+    limits = []
+    for part in filter(None, map(str.strip, raw_limits.split(";"))):
+        try:
+            limits.append(parse_amount(part, decimal))
+        except ValueError:
+            st.error(f"Approval limit not understood: {part}")
+    return decimal, day_first, dict(limits=limits, margin_percent=margin, days=days, multiple=multiple)
+
+
+def show_data_problems(ledger):
+    if len(ledger.skipped):
+        st.warning(f"{len(ledger.skipped):,} rows were left out because their amount could not be read.")
+        with st.expander("Rows left out"):
+            st.dataframe(ledger.skipped.rename(columns=str.capitalize), hide_index=True)
+    if ledger.bad_dates:
+        shown = ", ".join(map(str, ledger.bad_dates[:20])) + (" and more" if len(ledger.bad_dates) > 20 else "")
+        st.warning(
+            f"{len(ledger.bad_dates):,} dates could not be read, so those rows were not checked for repeat "
+            f"payments. Check the date order setting. Rows: {shown}"
+        )
+
+
+def show_ranked(ranked):
+    st.subheader("Transactions worth reviewing")
+    if ranked.empty:
+        st.info("None of the checks that ran flagged a transaction.")
+        return
+    a, b = st.columns([1, 2])
+    priorities = a.multiselect("Priority", ["High", "Medium", "Low"], default=["High", "Medium", "Low"])
+    search = b.text_input("Filter by vendor or reason")
+    view = ranked[ranked["Priority"].isin(priorities)]
+    if search:
+        text = view["Vendor"] + " " + view["Reasons"]
+        view = view[text.str.contains(re.escape(search), case=False)]
+    st.dataframe(
+        view.drop(columns="Score").assign(Amount=view["Amount"].astype(float)),
+        hide_index=True, use_container_width=True,
+        column_order=["Priority", "Row", "Amount", "Reasons", "Vendor", "Date", "Invoice"],
+        column_config={"Amount": st.column_config.NumberColumn(format="%.2f"),
+                       "Reasons": st.column_config.TextColumn(width="large")},
+    )
+    st.download_button(f"Download these {len(view):,} rows (CSV)", to_csv(view), "review_list.csv", "text/csv")
+    st.caption(
+        "Row is the row number in your file. Priority adds up the checks a row triggered; "
+        "it is not a probability. A flag is a reason to look, not evidence of wrongdoing."
+    )
+
+
+def ledger_page():
+    st.title("Ledger review")
+    st.write("Find the transactions in a ledger that most deserve a second look, and see why.")
+    chosen = choose_ledger()
+    if chosen is None:
+        return
+    table, is_sample = chosen
+    mapping = choose_columns(table)
+    decimal, day_first, options = choose_settings(is_sample)
+    ledger = prepare_ledger(table, mapping, decimal, day_first)
+    show_data_problems(ledger)
+    if ledger.rows.empty:
+        st.error("No amounts could be read. Check the amount column and number format.")
+        return
+    result = review(ledger, **options)
+
+    counts = result.ranked["Priority"].value_counts()
+    boxes = st.columns(4)
+    boxes[0].metric("Transactions checked", f"{len(ledger.rows):,}")
+    for box, level in zip(boxes[1:], ("High", "Medium", "Low")):
+        box.metric(f"{level} priority", f"{counts.get(level, 0):,}")
+
+    show_ranked(result.ranked)
+
+    st.subheader("Checks")
+    st.dataframe(
+        pd.DataFrame({
+            "Check": [c.title for c in result.checks],
+            "Result": [f"Not run: {c.not_run}" if c.not_run else f"{len(c.flags):,} rows" for c in result.checks],
+        }),
+        hide_index=True, use_container_width=True,
+    )
+
+    st.subheader("First digits across the ledger")
+    show_benford(result.benford)
+    vendors = vendor_benford(ledger)
+    if vendors:
+        with st.expander(f"Vendors with at least {benford.MIN_SAMPLE} transactions"):
+            st.dataframe(
+                pd.DataFrame([
+                    {"Vendor": name, "Amounts": r.n, "MAD": round(r.mad, 4),
+                     "Result": "Range too narrow to judge" if r.narrow
+                     else "Differs from Benford" if r.verdict == benford.DEVIATES else "No notable difference"}
+                    for name, r in vendors.items()
+                ]),
+                hide_index=True,
+            )
+
+
+def quick_page():
+    st.title("Quick check")
+    st.write("Compare the first digits of the numbers in a document or pasted text with Benford's law.")
+    decimal = DECIMALS[st.selectbox("Number format", list(DECIMALS))]
+    source = st.radio("Input", ["Paste text", "Upload a PDF or Word file"], horizontal=True)
+    if source == "Paste text":
+        text = st.text_area("Text or numbers (put each number on its own line)", height=200)
+    else:
+        upload = st.file_uploader("PDF (with selectable text) or .docx", type=["pdf", "docx"])
+        text = ""
+        if upload:
+            read = text_from_pdf if upload.name.lower().endswith(".pdf") else text_from_docx
+            try:
+                text = read(upload.getvalue())
+            except Exception:
+                st.error("This file could not be read. It may be damaged or password-protected.")
+                return
+            if not text.strip():
+                st.warning("No text found. Scanned documents are not supported.")
+                return
+    if not text.strip():
+        return
+    amounts = amounts_from_text(text, decimal)
+    st.write(f"Found {len(amounts):,} numbers. Dates and codes like INV-0012 are ignored.")
+    st.caption("Page numbers, years and phone numbers may still be counted.")
+    show_benford(benford.analyse(amounts))
+
+
+page = st.sidebar.radio("Tool", ["Ledger review", "Quick check"])
 try:
-    if input_mode == "📁 Upload a File" and uploaded_file:
-        ext = uploaded_file.name.split('.')[-1].lower()
-        if ext == "pdf":
-            numbers = extract_from_pdf(uploaded_file)
-        elif ext == "docx":
-            numbers = extract_from_docx(uploaded_file)
-        elif ext == "xlsx":
-            numbers = extract_from_excel(uploaded_file)
-        elif ext == "csv":
-            numbers = extract_from_csv(uploaded_file)
-
-    elif input_mode == "📝 Paste Text" and pasted_text.strip():
-        numbers = extract_numbers_from_text(pasted_text)
-
-    if numbers:
-        st.success(f"✅ Extracted {len(numbers)} numbers.")
-        
-        st.subheader("🔢 Data Summary")
-        col1, col2 = st.columns(2)
-        with col1:
-            st.metric("Total Numbers", len(numbers))
-        with col2:
-            st.metric("Non-Zero Numbers", len([n for n in numbers if n != 0]))
-
-        observed_freqs, observed_counts = leading_digit_analysis(numbers)
-        expected_probs = benford_distribution()
-
-        mad = calculate_benford_deviation(observed_freqs, expected_probs)
-        
-        total_count = sum(observed_counts)
-        expected_counts = [p * total_count for p in expected_probs]
-        obs_counts_ordered = [observed_counts.get(d, 0) for d in range(1, 10)]
-        chi_stat, p_value = chisquare(f_obs=obs_counts_ordered, f_exp=expected_counts)
-        
-        observed_dist = [observed_freqs.get(d,0) for d in range(1,10)]
-        ks_stat, ks_p = ks_2samp(observed_dist, expected_probs)
-        
-        confidence = calculate_confidence_estimate(mad, p_value, ks_p)
-        
-        st.subheader("📊 Distribution Comparison")
-        fig = plot_benford_comparison(observed_freqs, expected_probs, mad, confidence)
-        st.pyplot(fig)
-
-        st.subheader("📈 Statistical Analysis")
-        
-        col1, col2, col3, col4 = st.columns(4)
-        with col1:
-            st.metric("Chi-square p-value", f"{p_value:.4f}", 
-                     "Normal" if p_value > 0.05 else "Anomalous")
-        with col2:
-            st.metric("KS p-value", f"{ks_p:.4f}",
-                     "Normal" if ks_p > 0.05 else "Anomalous")
-        with col3:
-            st.metric("MAD Score", f"{mad:.4f}",
-                     "Good fit" if mad < 0.015 else "Moderate" if mad < 0.03 else "Poor fit")
-        with col4:
-            st.metric("Confidence Estimate", f"{confidence}%",
-                     "Original data" if confidence >= 70 else "Inconclusive" if confidence >= 40 else "Possible manipulation")
-        
-        st.subheader("🔍 Interpretation")
-        
-        if mad < 0.015:
-            st.success("""
-            **Excellent fit to Benford's Law**  
-            - Mean Absolute Deviation (MAD) < 0.015  
-            - Data shows strong conformity with expected distribution
-            """)
-        elif mad < 0.03:
-            st.warning("""
-            **Moderate fit to Benford's Law**  
-            - 0.015 ≤ MAD < 0.03  
-            - Minor deviations present but generally follows the pattern
-            """)
-        else:
-            st.error("""
-            **Significant deviation from Benford's Law**  
-            - MAD ≥ 0.03  
-            - Data shows substantial departure from expected distribution
-            """)
-        
-        confidence_text, status_type = get_confidence_interpretation(confidence)
-        
-        st.subheader("🔒 Confidence Estimation")
-        if status_type == "success":
-            st.success(f"**{confidence}% confidence this is original/natural data**\n{confidence_text}")
-        elif status_type == "warning":
-            st.warning(f"**{confidence}% confidence assessment (inconclusive)**\n{confidence_text}")
-        else:
-            st.error(f"**{confidence}% confidence this is original data**\n{confidence_text}")
-            
-        with st.expander("📝 Digit-by-Digit Analysis"):
-            digit_df = pd.DataFrame({
-                'Digit': range(1,10),
-                'Observed %': [observed_freqs.get(d,0)*100 for d in range(1,10)],
-                'Expected %': [p*100 for p in expected_probs],
-                'Difference': [observed_freqs.get(d,0)-expected_probs[d-1] for d in range(1,10)]
-            })
-            st.dataframe(digit_df.style.format({
-                'Observed %': '{:.2f}%',
-                'Expected %': '{:.2f}%',
-                'Difference': '{:.4f}'
-            }).applymap(lambda x: 'color: red' if isinstance(x, float) and abs(x) > 0.03 else '', 
-                          subset=['Difference']))
-
-    elif input_mode == "📁 Upload a File" and not uploaded_file:
-        st.info("📂 Please upload a file to begin.")
-    elif input_mode == "📝 Paste Text" and not pasted_text.strip():
-        st.info("✍️ Please paste some text to analyze.")
-    elif not numbers:
-        st.warning("⚠️ No numeric data found.")
-except Exception as e:
-    st.error(f"❌ An error occurred while processing the input: {e}")
+    if page == "Ledger review":
+        ledger_page()
+    else:
+        quick_page()
+except LedgerError as exc:
+    st.error(str(exc))

@@ -1,0 +1,11 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+# Listen on this computer only; ledgers are sensitive.
+address = "localhost"
+maxUploadSize = 50
+
+[client]
+# Don't show code or file contents in error messages.
+showErrorDetails = "none"
