@@ -1,9 +1,10 @@
 [tool.poetry]
 name = "benfords-checker"
-version = "0.1.0"
-description = ""
+version = "0.2.0"
+description = "Ranks ledger transactions worth a second look, with the reasons why"
 authors = ["lalit <laalit.sunaar@gmail.com>"]
 readme = "README.md"
+package-mode = false
 
 [tool.poetry.dependencies]
 python = ">=3.10"
@@ -16,6 +17,12 @@ pymupdf = "^1.25.5"
 numpy = "^2.2.4"
 scipy = "^1.15.2"
 
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
 
 [build-system]
 requires = ["poetry-core"]

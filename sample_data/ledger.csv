@@ -1,0 +1,1207 @@
+Invoice No,Date,Vendor,Amount
+INV-00001,2025-09-03,Harbour Catering (sample),199.45
+INV-00002,2025-02-16,Cedar IT Services (sample),6334.48
+INV-00003,2025-05-29,Bluebird Couriers (sample),108.98
+INV-00004,2025-04-24,Northwind Paper (sample),97.88
+INV-00005,2025-02-24,Oakline Repairs (sample),424.32
+INV-00006,2025-04-20,Summit Travel (sample),1267.43
+INV-00007,2025-05-20,Northwind Paper (sample),184.74
+INV-00008,2025-03-26,Harbour Catering (sample),76.19
+INV-00009,2025-07-10,Summit Travel (sample),376.90
+INV-00010,2025-11-07,Bluebird Couriers (sample),190.03
+INV-00011,2025-04-02,Oakline Repairs (sample),244.85
+INV-00012,2025-08-31,Harbour Catering (sample),124.75
+INV-00013,2025-10-08,Summit Travel (sample),5719.52
+INV-00014,2025-01-04,Summit Travel (sample),2551.81
+INV-00015,2025-09-18,Summit Travel (sample),84.15
+INV-00016,2025-07-31,Harbour Catering (sample),141.26
+INV-00017,2025-03-24,Lantern Design (sample),505.71
+INV-00018,2025-06-06,Harbour Catering (sample),183.42
+INV-00019,2025-01-24,Summit Travel (sample),736.79
+INV-00020,2025-11-17,Quayside Supplies (sample),107.89
+INV-00021,2025-12-25,Summit Travel (sample),134.10
+INV-00022,2025-03-16,Oakline Repairs (sample),390.98
+INV-00023,2025-11-22,Harbour Catering (sample),1975.80
+INV-00024,2025-05-22,Quayside Supplies (sample),440.16
+INV-00025,2025-06-14,Cedar IT Services (sample),503.37
+INV-00026,2025-06-15,Harbour Catering (sample),1035.31
+INV-00027,2025-05-23,Bluebird Couriers (sample),78.09
+INV-00028,2025-03-04,Harbour Catering (sample),96.83
+INV-00029,2025-01-14,Oakline Repairs (sample),1195.06
+INV-00030,2025-07-02,Northwind Paper (sample),63.08
+INV-00031,2025-12-12,Bluebird Couriers (sample),194.17
+INV-00032,2025-01-10,Oakline Repairs (sample),78.07
+INV-00033,2025-11-30,Oakline Repairs (sample),225.15
+INV-00034,2025-11-14,Lantern Design (sample),10654.20
+INV-00035,2025-08-16,Bluebird Couriers (sample),34.76
+INV-00036,2025-03-11,Summit Travel (sample),1296.63
+INV-00037,2025-06-19,Summit Travel (sample),82.12
+INV-00038,2025-07-06,Northwind Paper (sample),403.34
+INV-00039,2025-07-05,Northwind Paper (sample),37.30
+INV-00040,2025-10-20,Summit Travel (sample),872.10
+INV-00041,2025-04-17,Bluebird Couriers (sample),24.11
+INV-00042,2025-01-31,Bluebird Couriers (sample),49.00
+INV-00043,2025-12-13,Northwind Paper (sample),142.17
+INV-00044,2025-11-07,Cedar IT Services (sample),1721.75
+INV-00045,2025-06-14,Northwind Paper (sample),27.19
+INV-00046,2025-03-04,Northwind Paper (sample),60.45
+INV-00047,2025-04-13,Summit Travel (sample),768.99
+INV-00048,2025-04-14,Quayside Supplies (sample),44.39
+INV-00049,2025-04-23,Harbour Catering (sample),121.19
+INV-00050,2025-08-16,Lantern Design (sample),1629.25
+INV-00051,2025-04-21,Harbour Catering (sample),180.73
+INV-00052,2025-04-07,Quayside Supplies (sample),54.43
+INV-00053,2025-09-27,Northwind Paper (sample),166.06
+INV-00054,2025-04-29,Harbour Catering (sample),374.66
+INV-00055,2025-01-27,Lantern Design (sample),1545.33
+INV-00056,2025-10-17,Oakline Repairs (sample),295.71
+INV-00057,2025-12-01,Bluebird Couriers (sample),90.01
+INV-00058,2025-09-11,Northwind Paper (sample),80.52
+INV-00059,2025-10-21,Lantern Design (sample),1844.49
+INV-00060,2025-06-22,Cedar IT Services (sample),2045.92
+INV-00061,2025-11-25,Summit Travel (sample),218.80
+INV-00062,2025-08-04,Oakline Repairs (sample),79.85
+INV-00063,2025-05-18,Harbour Catering (sample),147.89
+INV-00064,2025-07-20,Oakline Repairs (sample),106.16
+INV-00065,2025-11-18,Quayside Supplies (sample),2598.38
+INV-00066,2025-01-23,Harbour Catering (sample),941.74
+INV-00067,2025-05-18,Lantern Design (sample),1606.42
+INV-00068,2025-03-27,Northwind Paper (sample),64.31
+INV-00069,2025-07-19,Quayside Supplies (sample),24.72
+INV-00070,2025-01-02,Harbour Catering (sample),170.75
+INV-00071,2025-05-12,Harbour Catering (sample),364.12
+INV-00072,2025-07-22,Bluebird Couriers (sample),37.64
+INV-00073,2025-04-14,Lantern Design (sample),2495.89
+INV-00074,2025-12-10,Cedar IT Services (sample),581.84
+INV-00075,2025-08-30,Oakline Repairs (sample),913.09
+INV-00076,2025-01-14,Quayside Supplies (sample),36.90
+INV-00077,2025-09-08,Bluebird Couriers (sample),114.33
+INV-00078,2025-11-08,Summit Travel (sample),890.66
+INV-00079,2025-09-25,Cedar IT Services (sample),2075.74
+INV-00080,2025-06-02,Northwind Paper (sample),93.40
+INV-00081,2025-10-06,Oakline Repairs (sample),608.41
+INV-00082,2025-07-15,Quayside Supplies (sample),95.90
+INV-00083,2025-04-30,Harbour Catering (sample),383.44
+INV-00084,2025-07-24,Quayside Supplies (sample),54.76
+INV-00085,2025-07-07,Bluebird Couriers (sample),193.09
+INV-00086,2025-08-01,Lantern Design (sample),2797.42
+INV-00087,2025-04-11,Quayside Supplies (sample),1440.02
+INV-00088,2025-09-03,Summit Travel (sample),1642.52
+INV-00089,2025-07-10,Lantern Design (sample),2567.66
+INV-00090,2025-04-01,Cedar IT Services (sample),3322.82
+INV-00091,2025-05-13,Cedar IT Services (sample),559.50
+INV-00092,2025-12-30,Northwind Paper (sample),413.36
+INV-00093,2025-10-07,Cedar IT Services (sample),3321.67
+INV-00094,2025-09-07,Bluebird Couriers (sample),40.98
+INV-00095,2025-07-30,Quayside Supplies (sample),35.70
+INV-00096,2025-07-02,Summit Travel (sample),521.88
+INV-00097,2025-11-17,Harbour Catering (sample),421.07
+INV-00098,2025-12-13,Northwind Paper (sample),6.24
+INV-00099,2025-08-28,Northwind Paper (sample),46.53
+INV-00100,2025-09-17,Summit Travel (sample),354.69
+INV-00101,2025-03-14,Quayside Supplies (sample),56.12
+INV-00102,2025-11-02,Summit Travel (sample),299.58
+INV-00103,2025-08-10,Oakline Repairs (sample),1427.26
+INV-00104,2025-11-07,Bluebird Couriers (sample),37.50
+INV-00105,2025-05-27,Cedar IT Services (sample),745.37
+INV-00106,2025-04-12,Oakline Repairs (sample),107.80
+INV-00107,2025-02-09,Oakline Repairs (sample),155.13
+INV-00108,2025-11-27,Lantern Design (sample),208.78
+INV-00109,2025-03-31,Cedar IT Services (sample),881.38
+INV-00110,2025-01-12,Summit Travel (sample),1648.69
+INV-00111,2025-02-15,Northwind Paper (sample),19.13
+INV-00112,2025-02-20,Oakline Repairs (sample),355.12
+INV-00113,2025-12-05,Cedar IT Services (sample),4717.72
+INV-00114,2025-03-01,Bluebird Couriers (sample),343.03
+INV-00115,2025-04-24,Cedar IT Services (sample),586.63
+INV-00116,2025-12-19,Summit Travel (sample),169.45
+INV-00117,2025-09-08,Lantern Design (sample),1788.40
+INV-00118,2025-06-08,Harbour Catering (sample),203.95
+INV-00119,2025-11-17,Oakline Repairs (sample),547.35
+INV-00120,2025-07-24,Quayside Supplies (sample),432.55
+INV-00121,2025-08-13,Lantern Design (sample),2365.75
+INV-00122,2025-10-29,Lantern Design (sample),948.19
+INV-00123,2025-08-23,Northwind Paper (sample),83.69
+INV-00124,2025-07-26,Oakline Repairs (sample),6212.77
+INV-00125,2025-02-04,Lantern Design (sample),756.16
+INV-00126,2025-11-19,Quayside Supplies (sample),92.01
+INV-00127,2025-02-16,Oakline Repairs (sample),210.32
+INV-00128,2025-09-05,Summit Travel (sample),364.78
+INV-00129,2025-11-06,Harbour Catering (sample),166.50
+INV-00130,2025-03-18,Bluebird Couriers (sample),19.83
+INV-00131,2025-01-25,Harbour Catering (sample),494.69
+INV-00132,2025-07-23,Cedar IT Services (sample),1752.11
+INV-00133,2025-02-19,Summit Travel (sample),1475.61
+INV-00134,2025-01-17,Harbour Catering (sample),346.11
+INV-00135,2025-11-26,Oakline Repairs (sample),1100.51
+INV-00136,2025-11-09,Summit Travel (sample),999.54
+INV-00137,2025-03-08,Cedar IT Services (sample),1180.16
+INV-00138,2025-10-14,Bluebird Couriers (sample),12.55
+INV-00139,2025-10-10,Oakline Repairs (sample),246.59
+INV-00140,2025-09-15,Cedar IT Services (sample),310.88
+INV-00141,2025-09-05,Lantern Design (sample),2939.42
+INV-00142,2025-07-12,Bluebird Couriers (sample),142.69
+INV-00143,2025-09-21,Cedar IT Services (sample),4150.41
+INV-00144,2025-10-03,Lantern Design (sample),5540.83
+INV-00145,2025-07-18,Summit Travel (sample),1224.39
+INV-00146,2025-08-05,Northwind Paper (sample),46.02
+INV-00147,2025-06-05,Northwind Paper (sample),66.76
+INV-00148,2025-02-13,Cedar IT Services (sample),6135.35
+INV-00149,2025-01-08,Cedar IT Services (sample),3893.88
+INV-00150,2025-04-29,Harbour Catering (sample),727.75
+INV-00151,2025-04-05,Northwind Paper (sample),20.59
+INV-00152,2025-12-28,Quayside Supplies (sample),198.21
+INV-00153,2025-09-29,Lantern Design (sample),826.66
+INV-00154,2025-02-24,Harbour Catering (sample),514.38
+INV-00155,2025-06-06,Quayside Supplies (sample),21.64
+INV-00156,2025-11-04,Lantern Design (sample),284.98
+INV-00157,2025-10-24,Northwind Paper (sample),111.01
+INV-00158,2025-09-02,Summit Travel (sample),327.45
+INV-00159,2025-05-01,Bluebird Couriers (sample),18450.75
+INV-00160,2025-02-23,Oakline Repairs (sample),300.48
+INV-00161,2025-06-30,Northwind Paper (sample),35.55
+INV-00162,2025-04-01,Bluebird Couriers (sample),21.99
+INV-00163,2025-11-03,Northwind Paper (sample),27.45
+INV-00164,2025-01-20,Harbour Catering (sample),324.38
+INV-00165,2025-11-05,Harbour Catering (sample),222.00
+INV-00166,2025-12-23,Cedar IT Services (sample),623.19
+INV-00167,2025-09-18,Summit Travel (sample),6254.52
+INV-00168,2025-02-06,Northwind Paper (sample),451.69
+INV-00169,2025-01-10,Harbour Catering (sample),130.48
+INV-00170,2025-01-06,Northwind Paper (sample),35.30
+INV-00171,2025-05-08,Quayside Supplies (sample),114.71
+INV-00172,2025-06-02,Oakline Repairs (sample),218.63
+INV-00173,2025-03-30,Lantern Design (sample),594.01
+INV-00174,2025-09-10,Lantern Design (sample),560.34
+INV-00175,2025-06-02,Bluebird Couriers (sample),41.65
+INV-00176,2025-04-17,Summit Travel (sample),72.64
+INV-00177,2025-09-03,Lantern Design (sample),837.22
+INV-00178,2025-05-22,Lantern Design (sample),1931.65
+INV-00179,2025-11-18,Oakline Repairs (sample),501.88
+INV-00180,2025-06-14,Lantern Design (sample),438.53
+INV-00181,2025-01-16,Harbour Catering (sample),307.30
+INV-00182,2025-05-15,Lantern Design (sample),3226.09
+INV-00183,2025-11-10,Summit Travel (sample),2000.00
+INV-00184,2025-02-14,Oakline Repairs (sample),103.43
+INV-00185,2025-05-10,Cedar IT Services (sample),451.61
+INV-00186,2025-11-25,Harbour Catering (sample),122.69
+INV-00187,2025-01-05,Quayside Supplies (sample),175.21
+INV-00188,2025-10-19,Quayside Supplies (sample),26.83
+INV-00189,2025-02-18,Harbour Catering (sample),448.43
+INV-00190,2025-06-11,Bluebird Couriers (sample),67.15
+INV-00191,2025-03-19,Summit Travel (sample),1748.36
+INV-00192,2025-12-05,Bluebird Couriers (sample),18.45
+INV-00193,2025-04-03,Cedar IT Services (sample),5322.81
+INV-00194,2025-05-15,Harbour Catering (sample),132.21
+INV-00195,2025-11-07,Northwind Paper (sample),29.52
+INV-00196,2025-03-25,Oakline Repairs (sample),187.29
+INV-00197,2025-01-28,Cedar IT Services (sample),1415.30
+INV-00198,2025-12-17,Cedar IT Services (sample),1018.13
+INV-00199,2025-12-09,Northwind Paper (sample),61.39
+INV-00200,2025-02-23,Quayside Supplies (sample),65.51
+INV-00201,2025-11-04,Harbour Catering (sample),417.32
+INV-00202,2025-10-04,Quayside Supplies (sample),47.77
+INV-00203,2025-01-19,Oakline Repairs (sample),133.04
+INV-00204,2025-04-03,Northwind Paper (sample),263.43
+INV-00205,2025-07-06,Cedar IT Services (sample),826.26
+INV-00206,2025-11-16,Harbour Catering (sample),575.71
+INV-00207,2025-02-27,Oakline Repairs (sample),158.71
+INV-00208,2025-04-08,Harbour Catering (sample),673.37
+INV-00209,2025-01-11,Oakline Repairs (sample),865.05
+INV-00210,2025-03-02,Northwind Paper (sample),236.09
+INV-00211,2025-06-14,Harbour Catering (sample),214.54
+INV-00212,2025-01-22,Quayside Supplies (sample),869.67
+INV-00213,2025-03-25,Summit Travel (sample),1203.86
+INV-00214,2025-07-12,Cedar IT Services (sample),253.02
+INV-00215,2025-12-24,Quayside Supplies (sample),138.91
+INV-00216,2025-08-18,Cedar IT Services (sample),1527.85
+INV-00217,2025-08-03,Northwind Paper (sample),78.03
+INV-00218,2025-02-28,Harbour Catering (sample),41.82
+INV-00219,2025-02-10,Oakline Repairs (sample),311.34
+INV-00220,2025-03-24,Quayside Supplies (sample),653.49
+INV-00221,2025-11-04,Northwind Paper (sample),143.22
+INV-00222,2025-11-03,Oakline Repairs (sample),2162.43
+INV-00223,2025-08-12,Northwind Paper (sample),82.43
+INV-00224,2025-10-27,Harbour Catering (sample),264.32
+INV-00225,2025-11-06,Cedar IT Services (sample),950.55
+INV-00226,2025-04-30,Summit Travel (sample),432.11
+INV-00227,2025-07-10,Lantern Design (sample),1024.74
+INV-00228,2025-06-26,Cedar IT Services (sample),402.96
+INV-00229,2025-10-03,Oakline Repairs (sample),454.53
+INV-00230,2025-10-06,Northwind Paper (sample),191.46
+INV-00231,2025-04-11,Cedar IT Services (sample),371.95
+INV-00232,2025-08-30,Quayside Supplies (sample),894.38
+INV-00233,2025-04-11,Bluebird Couriers (sample),109.31
+INV-00234,2025-03-15,Cedar IT Services (sample),2628.07
+INV-00235,2025-06-27,Cedar IT Services (sample),1072.37
+INV-00236,2025-12-30,Bluebird Couriers (sample),34.47
+INV-00237,2025-10-06,Northwind Paper (sample),111.03
+INV-00238,2025-05-15,Cedar IT Services (sample),370.48
+INV-00239,2025-05-24,Northwind Paper (sample),50.44
+INV-00240,2025-11-26,Harbour Catering (sample),1912.28
+INV-00241,2025-02-01,Quayside Supplies (sample),164.99
+INV-00242,2025-05-28,Cedar IT Services (sample),411.06
+INV-00243,2025-11-05,Lantern Design (sample),2441.53
+INV-00244,2025-02-06,Oakline Repairs (sample),653.67
+INV-00245,2025-08-06,Harbour Catering (sample),228.71
+INV-00246,2025-05-26,Northwind Paper (sample),98.70
+INV-00247,2025-03-30,Harbour Catering (sample),1138.98
+INV-00248,2025-02-11,Harbour Catering (sample),50.31
+INV-00249,2025-05-30,Bluebird Couriers (sample),42.81
+INV-00250,2025-02-03,Lantern Design (sample),1105.61
+INV-00251,2025-03-28,Bluebird Couriers (sample),19.48
+INV-00252,2025-09-19,Harbour Catering (sample),284.02
+INV-00253,2025-08-12,Northwind Paper (sample),75.29
+INV-00254,2025-02-23,Cedar IT Services (sample),997.25
+INV-00255,2025-03-10,Oakline Repairs (sample),81.91
+INV-00256,2025-10-24,Bluebird Couriers (sample),36.14
+INV-00257,2025-01-23,Bluebird Couriers (sample),37.48
+INV-00258,2025-10-07,Summit Travel (sample),608.14
+INV-00259,2025-03-20,Lantern Design (sample),1321.56
+INV-00260,2025-10-02,Oakline Repairs (sample),97.88
+INV-00261,2025-03-29,Quayside Supplies (sample),153.89
+INV-00262,2025-11-30,Quayside Supplies (sample),804.97
+INV-00263,2025-04-10,Northwind Paper (sample),30.57
+INV-00264,2025-10-28,Summit Travel (sample),324.93
+INV-00265,2025-03-24,Quayside Supplies (sample),292.82
+INV-00266,2025-06-03,Oakline Repairs (sample),374.68
+INV-00267,2025-11-13,Oakline Repairs (sample),319.76
+INV-00268,2025-05-18,Summit Travel (sample),176.06
+INV-00269,2025-02-19,Oakline Repairs (sample),761.84
+INV-00270,2025-06-18,Harbour Catering (sample),210.94
+INV-00271,2025-06-08,Harbour Catering (sample),383.11
+INV-00272,2025-09-24,Northwind Paper (sample),122.03
+INV-00273,2025-12-02,Northwind Paper (sample),669.02
+INV-00274,2025-04-25,Cedar IT Services (sample),2788.59
+INV-00275,2025-07-17,Harbour Catering (sample),129.68
+INV-00276,2025-11-20,Harbour Catering (sample),809.05
+INV-00277,2025-09-17,Quayside Supplies (sample),503.48
+INV-00278,2025-06-25,Bluebird Couriers (sample),30.53
+INV-00279,2025-01-03,Northwind Paper (sample),109.15
+INV-00280,2025-03-25,Lantern Design (sample),1307.19
+INV-00281,2025-04-24,Lantern Design (sample),986.01
+INV-00282,2025-06-25,Oakline Repairs (sample),344.97
+INV-00283,2025-06-27,Oakline Repairs (sample),761.97
+INV-00284,2025-02-19,Oakline Repairs (sample),308.21
+INV-00285,2025-10-21,Lantern Design (sample),431.02
+INV-00286,2025-10-11,Lantern Design (sample),693.53
+INV-00287,2025-07-18,Bluebird Couriers (sample),30.68
+INV-00288,2025-01-14,Harbour Catering (sample),406.56
+INV-00289,2025-08-22,Bluebird Couriers (sample),36.44
+INV-00290,2025-06-28,Quayside Supplies (sample),275.36
+INV-00291,2025-07-22,Lantern Design (sample),632.86
+INV-00292,2025-06-24,Bluebird Couriers (sample),118.30
+INV-00293,2025-12-30,Lantern Design (sample),5920.47
+INV-00294,2025-08-11,Quayside Supplies (sample),112.96
+INV-00295,2025-11-15,Oakline Repairs (sample),1494.43
+INV-00296,2025-08-08,Cedar IT Services (sample),566.18
+INV-00297,2025-09-24,Summit Travel (sample),1713.69
+INV-00298,2025-11-11,Harbour Catering (sample),698.67
+INV-00299,2025-09-23,Cedar IT Services (sample),1570.89
+INV-00300,2025-08-05,Oakline Repairs (sample),203.20
+INV-00301,2025-03-05,Quayside Supplies (sample),20.03
+INV-00302,2025-01-07,Quayside Supplies (sample),469.97
+INV-00303,2025-05-24,Lantern Design (sample),1199.08
+INV-00304,2025-03-14,Harbour Catering (sample),116.57
+INV-00305,2025-10-16,Oakline Repairs (sample),263.46
+INV-00306,2025-11-04,Quayside Supplies (sample),310.05
+INV-00307,2025-09-02,Cedar IT Services (sample),13387.89
+INV-00308,2025-11-15,Oakline Repairs (sample),286.22
+INV-00309,2025-05-11,Northwind Paper (sample),79.72
+INV-00310,2025-11-28,Cedar IT Services (sample),317.10
+INV-00311,2025-12-18,Cedar IT Services (sample),2625.22
+INV-00312,2025-03-09,Summit Travel (sample),237.85
+INV-00313,2025-06-24,Northwind Paper (sample),163.62
+INV-00314,2025-06-11,Cedar IT Services (sample),1413.13
+INV-00315,2025-05-21,Oakline Repairs (sample),1098.13
+INV-00316,2025-12-09,Northwind Paper (sample),31.29
+INV-00317,2025-11-23,Bluebird Couriers (sample),58.41
+INV-00318,2025-04-26,Harbour Catering (sample),352.64
+INV-00319,2025-11-11,Quayside Supplies (sample),170.66
+INV-00320,2025-03-31,Cedar IT Services (sample),991.76
+INV-00321,2025-04-08,Harbour Catering (sample),577.31
+INV-00322,2025-01-08,Harbour Catering (sample),326.51
+INV-00323,2025-07-27,Quayside Supplies (sample),96.79
+INV-00324,2025-12-29,Cedar IT Services (sample),2805.57
+INV-00325,2025-11-12,Oakline Repairs (sample),177.39
+INV-00326,2025-05-16,Summit Travel (sample),153.91
+INV-00327,2025-12-30,Bluebird Couriers (sample),317.56
+INV-00328,2025-07-16,Northwind Paper (sample),205.26
+INV-00329,2025-09-08,Bluebird Couriers (sample),47.02
+INV-00330,2025-07-07,Lantern Design (sample),2117.27
+INV-00331,2025-02-13,Bluebird Couriers (sample),140.89
+INV-00332,2025-08-17,Cedar IT Services (sample),765.61
+INV-00333,2025-12-24,Lantern Design (sample),460.90
+INV-00334,2025-03-29,Bluebird Couriers (sample),37.57
+INV-00335,2025-09-30,Cedar IT Services (sample),5553.07
+INV-00336,2025-08-14,Quayside Supplies (sample),216.13
+INV-00337,2025-11-24,Oakline Repairs (sample),1602.64
+INV-00338,2025-05-19,Summit Travel (sample),441.10
+INV-00339,2025-06-20,Northwind Paper (sample),73.20
+INV-00340,2025-12-27,Summit Travel (sample),3461.80
+INV-00341,2025-03-24,Bluebird Couriers (sample),85.75
+INV-00342,2025-12-05,Lantern Design (sample),4062.68
+INV-00343,2025-04-07,Cedar IT Services (sample),626.18
+INV-00344,2025-10-04,Bluebird Couriers (sample),16.34
+INV-00345,2025-09-16,Bluebird Couriers (sample),43.14
+INV-00346,2025-12-12,Quayside Supplies (sample),113.42
+INV-00347,2025-05-16,Bluebird Couriers (sample),37.76
+INV-00348,2025-04-07,Harbour Catering (sample),293.68
+INV-00349,2025-05-19,Bluebird Couriers (sample),59.56
+INV-00350,2025-01-04,Summit Travel (sample),169.19
+INV-00351,2025-03-25,Bluebird Couriers (sample),16.75
+INV-00352,2025-11-04,Quayside Supplies (sample),392.39
+INV-00353,2025-09-09,Oakline Repairs (sample),3208.93
+INV-00354,2025-03-26,Harbour Catering (sample),203.80
+INV-00355,2025-04-18,Cedar IT Services (sample),1231.86
+INV-00356,2025-10-03,Harbour Catering (sample),390.11
+INV-00357,2025-11-09,Quayside Supplies (sample),403.77
+INV-00358,2025-07-06,Cedar IT Services (sample),1023.12
+INV-00359,2025-06-17,Lantern Design (sample),1675.69
+INV-00360,2025-08-24,Bluebird Couriers (sample),4760.00
+INV-00361,2025-12-30,Quayside Supplies (sample),136.05
+INV-00362,2025-08-13,Summit Travel (sample),1219.23
+INV-00363,2025-05-18,Quayside Supplies (sample),97.18
+INV-00364,2025-10-07,Oakline Repairs (sample),137.01
+INV-00365,2025-03-23,Bluebird Couriers (sample),16.55
+INV-00366,2025-09-18,Lantern Design (sample),526.26
+INV-00367,2025-01-17,Cedar IT Services (sample),836.62
+INV-00368,2025-04-23,Oakline Repairs (sample),140.34
+INV-00369,2025-08-29,Harbour Catering (sample),206.25
+INV-00370,2025-06-04,Quayside Supplies (sample),231.03
+INV-00371,2025-12-23,Lantern Design (sample),963.32
+INV-00372,2025-12-11,Northwind Paper (sample),220.73
+INV-00373,2025-01-18,Northwind Paper (sample),104.11
+INV-00374,2025-06-20,Quayside Supplies (sample),33.60
+INV-00375,2025-01-30,Summit Travel (sample),793.22
+INV-00376,2025-07-11,Cedar IT Services (sample),73.90
+INV-00377,2025-07-10,Northwind Paper (sample),66.03
+INV-00378,2025-06-28,Harbour Catering (sample),133.13
+INV-00379,2025-07-18,Quayside Supplies (sample),52.29
+INV-00380,2025-03-12,Cedar IT Services (sample),3705.35
+INV-00381,2025-03-28,Quayside Supplies (sample),70.07
+INV-00382,2025-09-29,Quayside Supplies (sample),248.09
+INV-00383,2025-04-03,Oakline Repairs (sample),169.58
+INV-00384,2025-06-05,Cedar IT Services (sample),3628.24
+INV-00385,2025-10-14,Cedar IT Services (sample),5550.21
+INV-00386,2025-12-17,Northwind Paper (sample),142.50
+INV-00387,2025-01-02,Summit Travel (sample),385.87
+INV-00388,2025-07-28,Lantern Design (sample),718.40
+INV-00389,2025-01-15,Summit Travel (sample),29.23
+INV-00390,2025-03-11,Bluebird Couriers (sample),40.38
+INV-00391,2025-05-21,Lantern Design (sample),5782.03
+INV-00392,2025-02-07,Quayside Supplies (sample),97.28
+INV-00393,2025-08-13,Oakline Repairs (sample),428.38
+INV-00394,2025-01-12,Cedar IT Services (sample),7114.33
+INV-00395,2025-06-25,Oakline Repairs (sample),471.11
+INV-00396,2025-10-20,Northwind Paper (sample),171.08
+INV-00397,2025-02-21,Cedar IT Services (sample),692.09
+INV-00398,2025-10-21,Harbour Catering (sample),436.90
+INV-00399,2025-05-22,Bluebird Couriers (sample),145.04
+INV-00400,2025-03-05,Lantern Design (sample),3124.87
+INV-00401,2025-11-19,Lantern Design (sample),432.41
+INV-00402,2025-10-23,Quayside Supplies (sample),251.37
+INV-00403,2025-03-31,Cedar IT Services (sample),827.19
+INV-00404,2025-06-29,Summit Travel (sample),214.28
+INV-00405,2025-12-18,Summit Travel (sample),540.92
+INV-00406,2025-06-01,Harbour Catering (sample),234.87
+INV-00407,2025-09-26,Lantern Design (sample),1024.78
+INV-00408,2025-02-01,Oakline Repairs (sample),1843.86
+INV-00409,2025-10-08,Oakline Repairs (sample),636.82
+INV-00410,2025-03-14,Oakline Repairs (sample),130.17
+INV-00411,2025-02-08,Harbour Catering (sample),350.66
+INV-00412,2025-08-04,Summit Travel (sample),1852.95
+INV-00413,2025-03-29,Quayside Supplies (sample),111.22
+INV-00414,2025-04-24,Lantern Design (sample),2723.29
+INV-00415,2025-03-13,Lantern Design (sample),3800.57
+INV-00416,2025-08-14,Summit Travel (sample),192.10
+INV-00417,2025-09-11,Harbour Catering (sample),362.28
+INV-00418,2025-02-02,Cedar IT Services (sample),2175.74
+INV-00419,2025-06-12,Summit Travel (sample),792.82
+INV-00420,2025-06-18,Lantern Design (sample),1057.67
+INV-00421,2025-11-01,Oakline Repairs (sample),478.17
+INV-00422,2025-08-28,Northwind Paper (sample),51.86
+INV-00423,2025-07-06,Oakline Repairs (sample),858.14
+INV-00424,2025-07-03,Bluebird Couriers (sample),74.97
+INV-00425,2025-08-14,Bluebird Couriers (sample),17.26
+INV-00426,2025-04-06,Quayside Supplies (sample),94.02
+INV-00427,2025-03-09,Cedar IT Services (sample),1375.43
+INV-00428,2025-08-26,Summit Travel (sample),247.86
+INV-00429,2025-08-13,Cedar IT Services (sample),2683.85
+INV-00430,2025-11-21,Harbour Catering (sample),244.55
+INV-00431,2025-03-23,Lantern Design (sample),1281.28
+INV-00432,2025-11-03,Harbour Catering (sample),376.29
+INV-00433,2025-06-11,Oakline Repairs (sample),1299.46
+INV-00434,2025-02-21,Lantern Design (sample),3295.00
+INV-00435,2025-03-29,Northwind Paper (sample),15.27
+INV-00436,2025-02-19,Quayside Supplies (sample),4496.80
+INV-00437,2025-03-29,Summit Travel (sample),595.03
+INV-00438,2025-09-29,Bluebird Couriers (sample),23.39
+INV-00439,2025-03-12,Oakline Repairs (sample),827.43
+INV-00440,2025-04-01,Bluebird Couriers (sample),50.70
+INV-00441,2025-12-16,Summit Travel (sample),1049.98
+INV-00442,2025-06-11,Oakline Repairs (sample),286.90
+INV-00443,2025-02-26,Summit Travel (sample),352.16
+INV-00444,2025-05-29,Oakline Repairs (sample),549.32
+INV-00445,2025-01-30,Summit Travel (sample),3069.81
+INV-00446,2025-10-01,Northwind Paper (sample),61.09
+INV-00447,2025-09-26,Quayside Supplies (sample),51.48
+INV-00448,2025-02-03,Oakline Repairs (sample),76.55
+INV-00449,2025-10-03,Summit Travel (sample),4950.00
+INV-00450,2025-12-10,Quayside Supplies (sample),106.99
+INV-00451,2025-08-31,Bluebird Couriers (sample),16.38
+INV-00452,2025-06-15,Quayside Supplies (sample),172.42
+INV-00453,2025-10-24,Northwind Paper (sample),22.28
+INV-00454,2025-07-22,Cedar IT Services (sample),1178.75
+INV-00455,2025-09-08,Summit Travel (sample),2914.42
+INV-00456,2025-05-20,Northwind Paper (sample),82.64
+INV-00457,2025-08-04,Cedar IT Services (sample),2807.59
+INV-00458,2025-02-23,Oakline Repairs (sample),449.39
+INV-00459,2025-05-05,Harbour Catering (sample),295.26
+INV-00460,2025-03-02,Quayside Supplies (sample),59.18
+INV-00461,2025-12-05,Cedar IT Services (sample),3746.42
+INV-00462,2025-09-03,Bluebird Couriers (sample),16.30
+INV-00463,2025-04-28,Cedar IT Services (sample),961.17
+INV-00464,2025-03-28,Cedar IT Services (sample),1815.39
+INV-00465,2025-12-28,Cedar IT Services (sample),2246.86
+INV-00466,2025-04-20,Summit Travel (sample),819.20
+INV-00467,2025-12-31,Summit Travel (sample),4502.11
+INV-00468,2025-08-06,Bluebird Couriers (sample),87.18
+INV-00469,2025-09-24,Lantern Design (sample),6408.73
+INV-00470,2025-04-19,Lantern Design (sample),929.04
+INV-00471,2025-09-20,Bluebird Couriers (sample),20.51
+INV-00472,2025-12-26,Quayside Supplies (sample),355.98
+INV-00473,2025-04-09,Summit Travel (sample),481.36
+INV-00474,2025-04-07,Summit Travel (sample),1743.33
+INV-00475,2025-09-07,Quayside Supplies (sample),196.87
+INV-00476,2025-08-10,Oakline Repairs (sample),2149.55
+INV-00477,2025-05-14,Cedar IT Services (sample),4457.47
+INV-00478,2025-09-01,Harbour Catering (sample),285.42
+INV-00479,2025-05-02,Northwind Paper (sample),26.80
+INV-00480,2025-11-15,Northwind Paper (sample),58.42
+INV-00481,2025-09-25,Oakline Repairs (sample),62.91
+INV-00482,2025-11-16,Northwind Paper (sample),115.49
+INV-00483,2025-03-19,Summit Travel (sample),852.44
+INV-00484,2025-04-07,Bluebird Couriers (sample),183.60
+INV-00485,2025-03-01,Lantern Design (sample),2123.19
+INV-00486,2025-05-30,Quayside Supplies (sample),2006.14
+INV-00487,2025-03-16,Cedar IT Services (sample),9361.27
+INV-00488,2025-06-26,Harbour Catering (sample),451.82
+INV-00489,2025-06-19,Lantern Design (sample),872.62
+INV-00490,2025-04-22,Lantern Design (sample),5319.97
+INV-00491,2025-03-22,Lantern Design (sample),820.06
+INV-00492,2025-03-03,Summit Travel (sample),1956.45
+INV-00493,2025-07-20,Bluebird Couriers (sample),42.09
+INV-00494,2025-04-10,Summit Travel (sample),1523.69
+INV-00495,2025-05-12,Cedar IT Services (sample),1204.69
+INV-00496,2025-05-25,Northwind Paper (sample),115.47
+INV-00497,2025-04-25,Quayside Supplies (sample),70.87
+INV-00498,2025-12-13,Lantern Design (sample),581.92
+INV-00499,2025-06-22,Summit Travel (sample),1942.75
+INV-00500,2025-08-12,Bluebird Couriers (sample),29.45
+INV-00501,2025-11-20,Lantern Design (sample),943.36
+INV-00502,2025-03-07,Northwind Paper (sample),16.11
+INV-00503,2025-06-17,Northwind Paper (sample),145.18
+INV-00504,2025-11-08,Cedar IT Services (sample),474.37
+INV-00505,2025-10-07,Lantern Design (sample),1292.42
+INV-00506,2025-04-29,Harbour Catering (sample),739.22
+INV-00507,2025-10-12,Lantern Design (sample),2304.83
+INV-00508,2025-05-17,Harbour Catering (sample),469.75
+INV-00509,2025-09-02,Bluebird Couriers (sample),82.50
+INV-00510,2025-02-22,Cedar IT Services (sample),3896.22
+INV-00511,2025-08-05,Northwind Paper (sample),198.05
+INV-00512,2025-12-05,Bluebird Couriers (sample),71.54
+INV-00513,2025-02-21,Cedar IT Services (sample),1735.85
+INV-00514,2025-07-09,Cedar IT Services (sample),3159.37
+INV-00515,2025-08-24,Cedar IT Services (sample),897.35
+INV-00516,2025-10-16,Northwind Paper (sample),28.68
+INV-00517,2025-04-23,Quayside Supplies (sample),9.33
+INV-00518,2025-04-02,Quayside Supplies (sample),32.57
+INV-00519,2025-01-07,Lantern Design (sample),554.07
+INV-00520,2025-05-10,Harbour Catering (sample),151.88
+INV-00521,2025-10-17,Summit Travel (sample),652.20
+INV-00522,2025-02-28,Cedar IT Services (sample),106.44
+INV-00523,2025-06-25,Northwind Paper (sample),125.08
+INV-00524,2025-09-19,Harbour Catering (sample),54.68
+INV-00525,2025-10-01,Cedar IT Services (sample),16208.48
+INV-00526,2025-09-01,Cedar IT Services (sample),680.29
+INV-00527,2025-09-29,Quayside Supplies (sample),39.16
+INV-00528,2025-02-21,Summit Travel (sample),146.26
+INV-00529,2025-12-15,Oakline Repairs (sample),1624.11
+INV-00530,2025-03-10,Quayside Supplies (sample),546.22
+INV-00531,2025-07-14,Cedar IT Services (sample),1713.88
+INV-00532,2025-05-21,Summit Travel (sample),1910.48
+INV-00533,2025-11-23,Bluebird Couriers (sample),89.40
+INV-00534,2025-01-30,Northwind Paper (sample),119.50
+INV-00535,2025-12-04,Oakline Repairs (sample),578.92
+INV-00536,2025-03-31,Lantern Design (sample),387.86
+INV-00537,2025-03-21,Cedar IT Services (sample),6019.71
+INV-00538,2025-09-16,Oakline Repairs (sample),129.38
+INV-00539,2025-11-03,Summit Travel (sample),7698.26
+INV-00540,2025-09-18,Quayside Supplies (sample),49.25
+INV-00541,2025-12-08,Lantern Design (sample),1228.57
+INV-00542,2025-03-25,Lantern Design (sample),312.42
+INV-00543,2025-06-29,Cedar IT Services (sample),3372.35
+INV-00544,2025-01-26,Oakline Repairs (sample),1040.47
+INV-00545,2025-12-28,Quayside Supplies (sample),473.15
+INV-00546,2025-09-27,Oakline Repairs (sample),191.65
+INV-00547,2025-12-12,Lantern Design (sample),1005.86
+INV-00548,2025-09-28,Lantern Design (sample),176.50
+INV-00549,2025-01-02,Summit Travel (sample),45.78
+INV-00550,2025-09-27,Lantern Design (sample),166.54
+INV-00551,2025-02-18,Cedar IT Services (sample),4945.06
+INV-00552,2025-05-30,Oakline Repairs (sample),2528.23
+INV-00553,2025-09-19,Northwind Paper (sample),134.75
+INV-00554,2025-09-03,Summit Travel (sample),149.26
+INV-00555,2025-08-16,Summit Travel (sample),58.55
+INV-00556,2025-03-03,Harbour Catering (sample),754.27
+INV-00557,2025-10-27,Northwind Paper (sample),112.71
+INV-00558,2025-03-07,Harbour Catering (sample),175.47
+INV-00559,2025-06-05,Quayside Supplies (sample),14.42
+INV-00560,2025-05-30,Summit Travel (sample),485.93
+INV-00561,2025-10-15,Harbour Catering (sample),111.18
+INV-00562,2025-10-16,Harbour Catering (sample),157.19
+INV-00563,2025-05-05,Harbour Catering (sample),79.99
+INV-00564,2025-04-27,Oakline Repairs (sample),469.84
+INV-00565,2025-06-25,Northwind Paper (sample),47.35
+INV-00566,2025-10-26,Cedar IT Services (sample),296.24
+INV-00567,2025-01-28,Cedar IT Services (sample),467.66
+INV-00568,2025-08-22,Quayside Supplies (sample),521.36
+INV-00569,2025-07-08,Summit Travel (sample),440.49
+INV-00570,2025-04-18,Northwind Paper (sample),31.13
+INV-00571,2025-06-25,Harbour Catering (sample),56.00
+INV-00572,2025-11-12,Bluebird Couriers (sample),36.45
+INV-00573,2025-11-27,Harbour Catering (sample),461.47
+INV-00574,2025-08-22,Cedar IT Services (sample),1491.95
+INV-00575,2025-11-22,Summit Travel (sample),3234.24
+INV-00576,2025-09-08,Cedar IT Services (sample),799.51
+INV-00577,2025-12-05,Northwind Paper (sample),11.99
+INV-00578,2025-05-11,Oakline Repairs (sample),1558.45
+INV-00579,2025-03-06,Oakline Repairs (sample),701.18
+INV-00580,2025-03-01,Lantern Design (sample),988.11
+INV-00581,2025-04-17,Northwind Paper (sample),39.26
+INV-00582,2025-02-03,Harbour Catering (sample),274.41
+INV-00583,2025-11-11,Harbour Catering (sample),417.28
+INV-00584,2025-06-11,Northwind Paper (sample),79.94
+INV-00585,2025-01-14,Lantern Design (sample),899.20
+INV-00586,2025-07-12,Lantern Design (sample),3102.90
+INV-00587,2025-03-07,Northwind Paper (sample),147.83
+INV-00588,2025-11-27,Cedar IT Services (sample),1127.66
+INV-00589,2025-11-07,Lantern Design (sample),371.83
+INV-00590,2025-12-19,Quayside Supplies (sample),153.65
+INV-00591,2025-04-14,Quayside Supplies (sample),378.81
+INV-00592,2025-02-10,Summit Travel (sample),1844.38
+INV-00593,2025-04-06,Oakline Repairs (sample),169.60
+INV-00594,2025-02-21,Cedar IT Services (sample),250.51
+INV-00595,2025-06-11,Oakline Repairs (sample),1484.47
+INV-00596,2025-12-05,Cedar IT Services (sample),1131.63
+INV-00597,2025-05-12,Summit Travel (sample),363.15
+INV-00598,2025-10-26,Summit Travel (sample),344.72
+INV-00599,2025-12-13,Summit Travel (sample),3320.49
+INV-00600,2025-10-23,Harbour Catering (sample),380.04
+INV-00601,2025-12-08,Harbour Catering (sample),83.30
+INV-00602,2025-10-25,Cedar IT Services (sample),2766.14
+INV-00603,2025-04-02,Summit Travel (sample),831.38
+INV-00604,2025-05-26,Bluebird Couriers (sample),26.63
+INV-00605,2025-03-02,Cedar IT Services (sample),3685.01
+INV-00606,2025-01-29,Lantern Design (sample),6097.30
+INV-00607,2025-12-17,Harbour Catering (sample),390.81
+INV-00608,2025-01-07,Harbour Catering (sample),56.92
+INV-00609,2025-09-29,Lantern Design (sample),792.79
+INV-00610,2025-10-16,Oakline Repairs (sample),1088.16
+INV-00611,2025-01-25,Bluebird Couriers (sample),68.58
+INV-00612,2025-12-27,Cedar IT Services (sample),953.47
+INV-00613,2025-08-31,Oakline Repairs (sample),3537.57
+INV-00614,2025-12-26,Northwind Paper (sample),173.98
+INV-00615,2025-09-03,Summit Travel (sample),395.62
+INV-00616,2025-08-06,Summit Travel (sample),119.73
+INV-00617,2025-07-04,Cedar IT Services (sample),3401.46
+INV-00618,2025-07-16,Quayside Supplies (sample),1527.95
+INV-00619,2025-11-11,Quayside Supplies (sample),279.90
+INV-00620,2025-07-24,Lantern Design (sample),1685.51
+INV-00621,2025-10-07,Northwind Paper (sample),167.56
+INV-00622,2025-06-26,Quayside Supplies (sample),1130.88
+INV-00623,2025-09-03,Cedar IT Services (sample),800.17
+INV-00624,2025-05-16,Cedar IT Services (sample),1224.05
+INV-00625,2025-03-12,Northwind Paper (sample),90.73
+INV-00626,2025-09-15,Cedar IT Services (sample),948.90
+INV-00627,2025-09-29,Summit Travel (sample),812.32
+INV-00628,2025-06-15,Quayside Supplies (sample),54.89
+INV-00629,2025-10-23,Cedar IT Services (sample),4948.04
+INV-00630,2025-08-14,Northwind Paper (sample),51.85
+INV-00631,2025-06-10,Cedar IT Services (sample),357.66
+INV-00632,2025-12-30,Cedar IT Services (sample),794.58
+INV-00633,2025-04-29,Cedar IT Services (sample),172.12
+INV-00634,2025-01-11,Oakline Repairs (sample),154.72
+INV-00635,2025-11-26,Bluebird Couriers (sample),14.39
+INV-00636,2025-10-04,Oakline Repairs (sample),155.69
+INV-00637,2025-06-17,Northwind Paper (sample),17.26
+INV-00638,2025-11-15,Oakline Repairs (sample),281.90
+INV-00639,2025-10-11,Lantern Design (sample),137.94
+INV-00640,2025-04-03,Cedar IT Services (sample),1274.37
+INV-00641,2025-11-02,Northwind Paper (sample),83.22
+INV-00642,2025-07-29,Oakline Repairs (sample),225.12
+INV-00643,2025-07-02,Northwind Paper (sample),168.28
+INV-00644,2025-06-06,Cedar IT Services (sample),1395.39
+INV-00645,2025-03-11,Cedar IT Services (sample),1023.77
+INV-00646,2025-02-03,Harbour Catering (sample),238.05
+INV-00647,2025-01-01,Bluebird Couriers (sample),155.77
+INV-00648,2025-02-23,Summit Travel (sample),770.59
+INV-00649,2025-01-23,Cedar IT Services (sample),970.79
+INV-00650,2025-02-08,Harbour Catering (sample),181.47
+INV-00651,2025-08-30,Northwind Paper (sample),83.99
+INV-00652,2025-12-13,Oakline Repairs (sample),323.52
+INV-00653,2025-12-18,Harbour Catering (sample),129.09
+INV-00654,2025-01-23,Oakline Repairs (sample),311.24
+INV-00655,2025-02-01,Cedar IT Services (sample),186.85
+INV-00656,2025-06-01,Summit Travel (sample),427.79
+INV-00657,2025-06-16,Oakline Repairs (sample),1394.36
+INV-00658,2025-01-27,Harbour Catering (sample),571.23
+INV-00659,2025-04-13,Quayside Supplies (sample),379.73
+INV-00660,2025-12-14,Oakline Repairs (sample),518.35
+INV-00661,2025-05-21,Oakline Repairs (sample),526.15
+INV-00662,2025-02-25,Cedar IT Services (sample),3388.48
+INV-00663,2025-02-21,Harbour Catering (sample),128.57
+INV-00664,2025-06-01,Harbour Catering (sample),772.02
+INV-00665,2025-12-26,Oakline Repairs (sample),32.42
+INV-00666,2025-10-22,Quayside Supplies (sample),166.79
+INV-00667,2025-06-13,Lantern Design (sample),2793.77
+INV-00668,2025-12-14,Quayside Supplies (sample),59.31
+INV-00669,2025-02-07,Summit Travel (sample),566.48
+INV-00670,2025-01-26,Oakline Repairs (sample),571.89
+INV-00671,2025-10-16,Bluebird Couriers (sample),25.71
+INV-00672,2025-08-19,Lantern Design (sample),1639.75
+INV-00673,2025-04-07,Quayside Supplies (sample),131.66
+INV-00674,2025-10-12,Northwind Paper (sample),39.80
+INV-00675,2025-05-19,Harbour Catering (sample),244.28
+INV-00676,2025-02-07,Northwind Paper (sample),323.97
+INV-00677,2025-10-01,Bluebird Couriers (sample),137.54
+INV-00678,2025-04-14,Bluebird Couriers (sample),117.61
+INV-00679,2025-12-23,Summit Travel (sample),5321.25
+INV-00680,2025-04-23,Harbour Catering (sample),292.36
+INV-00681,2025-04-04,Harbour Catering (sample),195.03
+INV-00682,2025-09-13,Northwind Paper (sample),326.73
+INV-00683,2025-03-12,Cedar IT Services (sample),207.33
+INV-00684,2025-05-14,Oakline Repairs (sample),287.72
+INV-00685,2025-04-28,Summit Travel (sample),127.03
+INV-00686,2025-08-14,Oakline Repairs (sample),74.07
+INV-00687,2025-02-08,Summit Travel (sample),815.14
+INV-00688,2025-03-08,Quayside Supplies (sample),36.49
+INV-00689,2025-09-16,Summit Travel (sample),1645.40
+INV-00690,2025-03-27,Northwind Paper (sample),137.13
+INV-00691,2025-08-31,Quayside Supplies (sample),73.58
+INV-00692,2025-07-12,Quayside Supplies (sample),54.19
+INV-00693,2025-12-22,Bluebird Couriers (sample),103.34
+INV-00694,2025-06-06,Harbour Catering (sample),413.74
+INV-00695,2025-01-11,Oakline Repairs (sample),333.65
+INV-00696,2025-06-04,Summit Travel (sample),166.21
+INV-00697,2025-11-02,Oakline Repairs (sample),402.50
+INV-00698,2025-05-22,Northwind Paper (sample),78.94
+INV-00699,2025-02-15,Oakline Repairs (sample),97.19
+INV-00700,2025-04-02,Oakline Repairs (sample),227.71
+INV-00701,2025-08-07,Northwind Paper (sample),261.44
+INV-00702,2025-11-03,Bluebird Couriers (sample),84.48
+INV-00703,2025-01-14,Quayside Supplies (sample),30.21
+INV-00704,2025-02-04,Bluebird Couriers (sample),88.55
+INV-00705,2025-01-26,Harbour Catering (sample),135.88
+INV-00706,2025-12-10,Lantern Design (sample),673.83
+INV-00707,2025-09-08,Bluebird Couriers (sample),73.93
+INV-00708,2025-01-20,Oakline Repairs (sample),2081.27
+INV-00709,2025-01-08,Cedar IT Services (sample),1233.23
+INV-00710,2025-02-11,Northwind Paper (sample),56.11
+INV-00711,2025-01-30,Oakline Repairs (sample),160.20
+INV-00712,2025-04-24,Cedar IT Services (sample),1392.84
+INV-00713,2025-09-30,Quayside Supplies (sample),261.13
+INV-00714,2025-11-26,Summit Travel (sample),209.63
+INV-00715,2025-02-12,Northwind Paper (sample),27.91
+INV-00716,2025-04-22,Northwind Paper (sample),239.43
+INV-00717,2025-01-05,Northwind Paper (sample),79.95
+INV-00718,2025-06-05,Harbour Catering (sample),196.59
+INV-00719,2025-12-26,Cedar IT Services (sample),2457.64
+INV-00720,2025-08-05,Bluebird Couriers (sample),32.66
+INV-00721,2025-05-29,Northwind Paper (sample),30.47
+INV-00722,2025-03-26,Bluebird Couriers (sample),22.21
+INV-00723,2025-11-02,Quayside Supplies (sample),640.24
+INV-00724,2025-06-03,Oakline Repairs (sample),78.39
+INV-00725,2025-02-23,Bluebird Couriers (sample),59.13
+INV-00726,2025-11-20,Bluebird Couriers (sample),67.27
+INV-00727,2025-11-18,Bluebird Couriers (sample),32.97
+INV-00728,2025-11-30,Bluebird Couriers (sample),53.46
+INV-00729,2025-11-19,Lantern Design (sample),880.28
+INV-00730,2025-12-25,Lantern Design (sample),828.40
+INV-00731,2025-07-21,Bluebird Couriers (sample),74.82
+INV-00732,2025-07-10,Bluebird Couriers (sample),44.68
+INV-00733,2025-09-18,Lantern Design (sample),549.12
+INV-00734,2025-07-30,Oakline Repairs (sample),653.84
+INV-00735,2025-04-05,Lantern Design (sample),1565.00
+INV-00736,2025-10-14,Lantern Design (sample),8375.50
+INV-00737,2025-05-01,Harbour Catering (sample),765.89
+INV-00738,2025-04-06,Cedar IT Services (sample),617.43
+INV-00739,2025-02-10,Harbour Catering (sample),232.14
+INV-00740,2025-01-29,Bluebird Couriers (sample),14.66
+INV-00741,2025-05-31,Summit Travel (sample),723.40
+INV-00742,2025-05-02,Harbour Catering (sample),175.12
+INV-00743,2025-08-24,Summit Travel (sample),828.72
+INV-00744,2025-12-24,Oakline Repairs (sample),154.64
+INV-00745,2025-01-01,Quayside Supplies (sample),38.13
+INV-00746,2025-05-16,Northwind Paper (sample),272.08
+INV-00747,2025-11-13,Lantern Design (sample),1337.50
+INV-00748,2025-07-04,Quayside Supplies (sample),188.28
+INV-00749,2025-05-20,Oakline Repairs (sample),205.12
+INV-00750,2025-03-20,Summit Travel (sample),308.38
+INV-00751,2025-08-09,Bluebird Couriers (sample),38.06
+INV-00752,2025-03-03,Northwind Paper (sample),238.20
+INV-00753,2025-05-06,Northwind Paper (sample),69.15
+INV-00754,2025-10-10,Quayside Supplies (sample),90.38
+INV-00755,2025-09-27,Oakline Repairs (sample),3774.63
+INV-00756,2025-01-26,Cedar IT Services (sample),611.39
+INV-00757,2025-04-26,Cedar IT Services (sample),2273.50
+INV-00758,2025-11-24,Northwind Paper (sample),75.87
+INV-00759,2025-11-06,Lantern Design (sample),360.33
+INV-00760,2025-04-19,Lantern Design (sample),1053.51
+INV-00761,2025-02-24,Bluebird Couriers (sample),22.24
+INV-00762,2025-08-09,Bluebird Couriers (sample),74.03
+INV-00763,2025-02-17,Summit Travel (sample),1767.96
+INV-00764,2025-11-20,Cedar IT Services (sample),1466.72
+INV-00765,2025-12-04,Harbour Catering (sample),433.23
+INV-00766,2025-02-20,Lantern Design (sample),1419.35
+INV-00767,2025-12-14,Harbour Catering (sample),217.47
+INV-00768,2025-11-21,Oakline Repairs (sample),727.56
+INV-00769,2025-01-18,Harbour Catering (sample),408.76
+INV-00770,2025-09-13,Summit Travel (sample),368.89
+INV-00771,2025-12-20,Bluebird Couriers (sample),76.86
+INV-00772,2025-10-13,Northwind Paper (sample),113.77
+INV-00773,2025-12-26,Summit Travel (sample),467.42
+INV-00774,2025-01-15,Oakline Repairs (sample),26.16
+INV-00775,2025-02-11,Quayside Supplies (sample),241.60
+INV-00776,2025-07-05,Lantern Design (sample),1994.65
+INV-00777,2025-11-24,Cedar IT Services (sample),1514.89
+INV-00778,2025-03-13,Northwind Paper (sample),84.51
+INV-00779,2025-11-16,Northwind Paper (sample),45.01
+INV-00780,2025-08-22,Oakline Repairs (sample),30.82
+INV-00781,2025-06-22,Oakline Repairs (sample),194.06
+INV-00782,2025-08-04,Cedar IT Services (sample),3004.69
+INV-00783,2025-05-21,Lantern Design (sample),912.19
+INV-00784,2025-08-31,Oakline Repairs (sample),262.07
+INV-00785,2025-09-25,Summit Travel (sample),421.62
+INV-00786,2025-03-12,Cedar IT Services (sample),1332.19
+INV-00787,2025-06-07,Oakline Repairs (sample),185.54
+INV-00788,2025-01-24,Lantern Design (sample),4420.29
+INV-00789,2025-07-26,Northwind Paper (sample),208.61
+INV-00790,2025-06-11,Northwind Paper (sample),156.44
+INV-00791,2025-11-24,Harbour Catering (sample),734.86
+INV-00792,2025-09-02,Bluebird Couriers (sample),38.65
+INV-00793,2025-08-10,Harbour Catering (sample),142.58
+INV-00794,2025-04-23,Bluebird Couriers (sample),5.53
+INV-00795,2025-02-20,Oakline Repairs (sample),113.87
+INV-00796,2025-12-23,Quayside Supplies (sample),65.67
+INV-00797,2025-02-26,Harbour Catering (sample),70.50
+INV-00798,2025-12-15,Harbour Catering (sample),212.64
+INV-00799,2025-12-30,Harbour Catering (sample),686.08
+INV-00800,2025-12-07,Cedar IT Services (sample),2445.84
+INV-00801,2025-08-20,Lantern Design (sample),318.98
+INV-00802,2025-09-22,Summit Travel (sample),1335.77
+INV-00803,2025-07-11,Lantern Design (sample),2120.46
+INV-00804,2025-02-02,Quayside Supplies (sample),46.93
+INV-00805,2025-07-14,Bluebird Couriers (sample),69.36
+INV-00806,2025-10-18,Cedar IT Services (sample),577.42
+INV-00807,2025-06-05,Oakline Repairs (sample),443.61
+INV-00808,2025-03-07,Cedar IT Services (sample),1438.47
+INV-00809,2025-05-09,Lantern Design (sample),2154.81
+INV-00810,2025-08-26,Northwind Paper (sample),6.47
+INV-00811,2025-01-19,Summit Travel (sample),1014.06
+INV-00812,2025-06-14,Oakline Repairs (sample),583.30
+INV-00813,2025-04-28,Harbour Catering (sample),527.86
+INV-00814,2025-09-27,Lantern Design (sample),1067.72
+INV-00815,2025-07-23,Lantern Design (sample),601.40
+INV-00816,2025-09-16,Northwind Paper (sample),62.45
+INV-00817,2025-11-01,Bluebird Couriers (sample),15.62
+INV-00818,2025-03-01,Northwind Paper (sample),71.05
+INV-00819,2025-07-17,Bluebird Couriers (sample),68.92
+INV-00820,2025-08-27,Cedar IT Services (sample),7341.26
+INV-00821,2025-02-15,Lantern Design (sample),491.84
+INV-00822,2025-08-21,Quayside Supplies (sample),186.43
+INV-00823,2025-12-03,Lantern Design (sample),2607.69
+INV-00824,2025-08-04,Quayside Supplies (sample),306.70
+INV-00825,2025-08-26,Bluebird Couriers (sample),9.98
+INV-00826,2025-12-05,Quayside Supplies (sample),180.48
+INV-00827,2025-12-09,Oakline Repairs (sample),230.59
+INV-00828,2025-03-18,Cedar IT Services (sample),1165.96
+INV-00829,2025-09-04,Cedar IT Services (sample),25790.41
+INV-00830,2025-11-03,Oakline Repairs (sample),442.22
+INV-00831,2025-01-03,Harbour Catering (sample),303.10
+INV-00832,2025-07-29,Lantern Design (sample),1003.53
+INV-00833,2025-10-14,Bluebird Couriers (sample),4990.00
+INV-00834,2025-09-30,Harbour Catering (sample),254.91
+INV-00835,2025-02-14,Quayside Supplies (sample),552.71
+INV-00836,2025-03-29,Cedar IT Services (sample),421.13
+INV-00837,2025-05-24,Summit Travel (sample),1084.30
+INV-00838,2025-11-02,Oakline Repairs (sample),7000.00
+INV-00839,2025-08-17,Bluebird Couriers (sample),57.88
+INV-00840,2025-11-24,Quayside Supplies (sample),1793.58
+INV-00841,2025-07-31,Harbour Catering (sample),316.35
+INV-00842,2025-09-10,Cedar IT Services (sample),1486.49
+INV-00843,2025-05-15,Summit Travel (sample),180.67
+INV-00844,2025-07-15,Bluebird Couriers (sample),82.17
+INV-00845,2025-05-09,Lantern Design (sample),1000.57
+INV-00846,2025-08-19,Lantern Design (sample),333.13
+INV-00847,2025-01-04,Bluebird Couriers (sample),8.39
+INV-00848,2025-11-27,Oakline Repairs (sample),162.78
+INV-00849,2025-05-13,Harbour Catering (sample),1371.49
+INV-00850,2025-06-11,Summit Travel (sample),1436.55
+INV-00851,2025-05-16,Oakline Repairs (sample),1212.07
+INV-00852,2025-04-28,Quayside Supplies (sample),59.59
+INV-00853,2025-11-09,Lantern Design (sample),839.93
+INV-00854,2025-07-20,Cedar IT Services (sample),555.15
+INV-00855,2025-04-25,Quayside Supplies (sample),61.76
+INV-00856,2025-01-14,Harbour Catering (sample),104.83
+INV-00857,2025-09-22,Oakline Repairs (sample),1634.23
+INV-00858,2025-09-05,Harbour Catering (sample),578.26
+INV-00859,2025-03-10,Northwind Paper (sample),54.42
+INV-00860,2025-10-18,Bluebird Couriers (sample),34.09
+INV-00861,2025-10-15,Quayside Supplies (sample),437.55
+INV-00862,2025-12-04,Bluebird Couriers (sample),21.13
+INV-00863,2025-07-15,Northwind Paper (sample),175.72
+INV-00864,2025-01-21,Northwind Paper (sample),148.86
+INV-00865,2025-06-02,Summit Travel (sample),481.40
+INV-00866,2025-10-17,Summit Travel (sample),117.86
+INV-00867,2025-02-24,Summit Travel (sample),1069.48
+INV-00868,2025-05-17,Lantern Design (sample),2594.66
+INV-00869,2025-06-23,Quayside Supplies (sample),4899.99
+INV-00870,2025-01-01,Lantern Design (sample),392.58
+INV-00871,2025-06-04,Harbour Catering (sample),73.43
+INV-00872,2025-04-07,Lantern Design (sample),253.13
+INV-00873,2025-10-01,Lantern Design (sample),1143.79
+INV-00874,2025-03-03,Harbour Catering (sample),635.07
+INV-00875,2025-01-04,Harbour Catering (sample),479.76
+INV-00876,2025-07-17,Quayside Supplies (sample),497.02
+INV-00877,2025-10-28,Cedar IT Services (sample),2650.26
+INV-00878,2025-05-18,Bluebird Couriers (sample),26.87
+INV-00879,2025-03-07,Harbour Catering (sample),724.85
+INV-00880,2025-01-28,Lantern Design (sample),3708.48
+INV-00881,2025-11-06,Cedar IT Services (sample),1696.73
+INV-00882,2025-02-07,Summit Travel (sample),1547.03
+INV-00883,2025-08-09,Oakline Repairs (sample),141.85
+INV-00884,2025-02-16,Summit Travel (sample),514.52
+INV-00885,2025-09-23,Northwind Paper (sample),62.63
+INV-00886,2025-05-03,Lantern Design (sample),2985.26
+INV-00887,2025-07-15,Northwind Paper (sample),50.00
+INV-00888,2025-04-21,Bluebird Couriers (sample),26.20
+INV-00889,2025-08-30,Summit Travel (sample),358.51
+INV-00890,2025-12-12,Quayside Supplies (sample),29.06
+INV-00891,2025-04-28,Oakline Repairs (sample),2617.22
+INV-00892,2025-08-09,Lantern Design (sample),262.46
+INV-00893,2025-09-05,Quayside Supplies (sample),239.45
+INV-00894,2025-12-27,Quayside Supplies (sample),144.91
+INV-00895,2025-12-09,Harbour Catering (sample),720.86
+INV-00896,2025-01-10,Quayside Supplies (sample),50.02
+INV-00897,2025-05-24,Bluebird Couriers (sample),64.24
+INV-00898,2025-01-27,Bluebird Couriers (sample),79.32
+INV-00899,2025-09-28,Lantern Design (sample),1355.48
+INV-00900,2025-02-20,Harbour Catering (sample),209.61
+INV-00901,2025-11-15,Northwind Paper (sample),55.72
+INV-00902,2025-08-30,Cedar IT Services (sample),755.94
+INV-00903,2025-11-26,Cedar IT Services (sample),321.15
+INV-00904,2025-01-02,Northwind Paper (sample),44.54
+INV-00905,2025-07-29,Bluebird Couriers (sample),78.35
+INV-00906,2025-11-07,Quayside Supplies (sample),297.04
+INV-00907,2025-05-26,Summit Travel (sample),403.21
+INV-00908,2025-06-17,Cedar IT Services (sample),2828.45
+INV-00909,2025-12-20,Quayside Supplies (sample),277.55
+INV-00910,2025-08-06,Harbour Catering (sample),1491.02
+INV-00911,2025-12-18,Northwind Paper (sample),77.99
+INV-00912,2025-09-12,Summit Travel (sample),634.27
+INV-00913,2025-10-11,Summit Travel (sample),503.09
+INV-00914,2025-09-11,Cedar IT Services (sample),10193.65
+INV-00915,2025-01-07,Oakline Repairs (sample),834.55
+INV-00916,2025-07-29,Summit Travel (sample),4271.38
+INV-00917,2025-12-07,Harbour Catering (sample),648.48
+INV-00918,2025-04-20,Cedar IT Services (sample),1670.42
+INV-00919,2025-10-31,Summit Travel (sample),396.65
+INV-00920,2025-10-16,Bluebird Couriers (sample),14.60
+INV-00921,2025-12-02,Cedar IT Services (sample),4396.30
+INV-00922,2025-05-26,Quayside Supplies (sample),16.40
+INV-00923,2025-02-08,Harbour Catering (sample),154.89
+INV-00924,2025-08-23,Harbour Catering (sample),4274.57
+INV-00925,2025-01-07,Oakline Repairs (sample),197.96
+INV-00926,2025-10-06,Bluebird Couriers (sample),21310.40
+INV-00927,2025-07-24,Summit Travel (sample),136.70
+INV-00928,2025-06-16,Summit Travel (sample),1593.13
+INV-00929,2025-07-28,Bluebird Couriers (sample),26.88
+INV-00930,2025-02-02,Bluebird Couriers (sample),39.27
+INV-00931,2025-09-21,Cedar IT Services (sample),719.53
+INV-00932,2025-07-26,Harbour Catering (sample),237.38
+INV-00933,2025-04-02,Quayside Supplies (sample),224.42
+INV-00934,2025-01-04,Quayside Supplies (sample),100.85
+INV-00935,2025-04-02,Summit Travel (sample),301.68
+INV-00936,2025-10-10,Northwind Paper (sample),245.81
+INV-00937,2025-05-15,Cedar IT Services (sample),2347.53
+INV-00938,2025-03-02,Northwind Paper (sample),110.87
+INV-00939,2025-08-04,Summit Travel (sample),218.78
+INV-00940,2025-11-28,Quayside Supplies (sample),81.70
+INV-00941,2025-03-31,Northwind Paper (sample),112.18
+INV-00942,2025-01-11,Lantern Design (sample),2490.98
+INV-00943,2025-11-28,Cedar IT Services (sample),661.34
+INV-00944,2025-11-11,Bluebird Couriers (sample),35.35
+INV-00945,2025-06-28,Oakline Repairs (sample),119.53
+INV-00946,2025-05-12,Oakline Repairs (sample),480.98
+INV-00947,2025-10-07,Bluebird Couriers (sample),15.42
+INV-00948,2025-04-30,Harbour Catering (sample),276.93
+INV-00949,2025-06-12,Summit Travel (sample),660.67
+INV-00950,2025-03-22,Bluebird Couriers (sample),76.47
+INV-00951,2025-06-22,Harbour Catering (sample),253.54
+INV-00952,2025-09-16,Northwind Paper (sample),106.77
+INV-00953,2025-05-16,Cedar IT Services (sample),4058.58
+INV-00954,2025-03-18,Northwind Paper (sample),41.43
+INV-00955,2025-03-29,Northwind Paper (sample),9.83
+INV-00956,2025-04-30,Summit Travel (sample),473.64
+INV-00957,2025-02-15,Summit Travel (sample),905.27
+INV-00958,2025-06-25,Summit Travel (sample),165.20
+INV-00959,2025-04-14,Cedar IT Services (sample),2008.15
+INV-00960,2025-03-27,Harbour Catering (sample),175.12
+INV-00961,2025-10-18,Quayside Supplies (sample),92.36
+INV-00962,2025-05-17,Cedar IT Services (sample),3000.00
+INV-00963,2025-11-22,Quayside Supplies (sample),130.96
+INV-00964,2025-07-30,Summit Travel (sample),1056.16
+INV-00965,2025-09-07,Oakline Repairs (sample),612.42
+INV-00966,2025-02-15,Northwind Paper (sample),40.34
+INV-00967,2025-05-01,Harbour Catering (sample),335.96
+INV-00968,2025-04-10,Oakline Repairs (sample),4640.15
+INV-00969,2025-11-24,Summit Travel (sample),254.14
+INV-00970,2025-07-02,Harbour Catering (sample),401.01
+INV-00971,2025-09-28,Bluebird Couriers (sample),52.55
+INV-00972,2025-03-23,Oakline Repairs (sample),374.35
+INV-00973,2025-07-24,Quayside Supplies (sample),129.12
+INV-00974,2025-08-27,Lantern Design (sample),296.05
+INV-00975,2025-07-23,Bluebird Couriers (sample),34.25
+INV-00976,2025-11-08,Harbour Catering (sample),355.12
+INV-00977,2025-07-22,Summit Travel (sample),414.45
+INV-00978,2025-09-19,Northwind Paper (sample),187.64
+INV-00979,2025-01-21,Bluebird Couriers (sample),81.36
+INV-00980,2025-07-07,Bluebird Couriers (sample),33.87
+INV-00981,2025-06-09,Quayside Supplies (sample),2018.94
+INV-00982,2025-07-07,Oakline Repairs (sample),974.46
+INV-00983,2025-06-14,Northwind Paper (sample),68.95
+INV-00984,2025-01-27,Cedar IT Services (sample),4167.52
+INV-00985,2025-03-31,Harbour Catering (sample),112.66
+INV-00986,2025-04-29,Bluebird Couriers (sample),58.21
+INV-00987,2025-01-12,Summit Travel (sample),659.32
+INV-00988,2025-05-24,Oakline Repairs (sample),523.30
+INV-00989,2025-10-06,Cedar IT Services (sample),5397.24
+INV-00990,2025-11-17,Summit Travel (sample),274.82
+INV-00991,2025-07-29,Northwind Paper (sample),19.03
+INV-00992,2025-12-27,Bluebird Couriers (sample),58.02
+INV-00993,2025-06-06,Lantern Design (sample),2076.60
+INV-00994,2025-04-01,Harbour Catering (sample),232.12
+INV-00995,2025-02-10,Summit Travel (sample),508.00
+INV-00996,2025-02-25,Quayside Supplies (sample),159.72
+INV-00997,2025-04-20,Harbour Catering (sample),1580.43
+INV-00998,2025-03-19,Lantern Design (sample),879.09
+INV-00999,2025-03-09,Harbour Catering (sample),420.68
+INV-01000,2025-02-14,Bluebird Couriers (sample),220.93
+INV-01001,2025-10-21,Bluebird Couriers (sample),29.26
+INV-01002,2025-11-24,Northwind Paper (sample),94.46
+INV-01003,2025-01-28,Bluebird Couriers (sample),16875.20
+INV-01004,2025-12-02,Bluebird Couriers (sample),13.90
+INV-01005,2025-09-26,Cedar IT Services (sample),610.98
+INV-01006,2025-07-24,Quayside Supplies (sample),1044.53
+INV-01007,2025-08-06,Bluebird Couriers (sample),41.73
+INV-01008,2025-06-02,Quayside Supplies (sample),75.74
+INV-01009,2025-11-27,Bluebird Couriers (sample),7.39
+INV-01010,2025-04-20,Harbour Catering (sample),227.19
+INV-01011,2025-10-24,Cedar IT Services (sample),2219.05
+INV-01012,2025-04-09,Lantern Design (sample),585.29
+INV-01013,2025-01-11,Quayside Supplies (sample),82.30
+INV-01014,2025-01-05,Harbour Catering (sample),914.22
+INV-01015,2025-07-02,Bluebird Couriers (sample),52.64
+INV-01016,2025-03-24,Quayside Supplies (sample),281.64
+INV-01017,2025-01-24,Bluebird Couriers (sample),28.48
+INV-01018,2025-06-18,Bluebird Couriers (sample),10.68
+INV-01019,2025-07-19,Oakline Repairs (sample),2055.49
+INV-01020,2025-07-02,Cedar IT Services (sample),3080.97
+INV-01021,2025-01-15,Oakline Repairs (sample),257.32
+INV-01022,2025-08-23,Northwind Paper (sample),39.46
+INV-01023,2025-10-19,Summit Travel (sample),374.84
+INV-01024,2025-08-05,Bluebird Couriers (sample),22.35
+INV-01025,2025-06-12,Northwind Paper (sample),4975.50
+INV-01026,2025-05-13,Summit Travel (sample),1045.71
+INV-01027,2025-06-02,Bluebird Couriers (sample),89.50
+INV-01028,2025-08-20,Bluebird Couriers (sample),59.09
+INV-01029,2025-08-09,Quayside Supplies (sample),143.55
+INV-01030,2025-03-20,Quayside Supplies (sample),973.92
+INV-01031,2025-02-03,Harbour Catering (sample),154.08
+INV-01032,2025-07-14,Northwind Paper (sample),69.95
+INV-01033,2025-02-25,Harbour Catering (sample),514.69
+INV-01034,2025-09-03,Harbour Catering (sample),539.31
+INV-01035,2025-01-27,Lantern Design (sample),3928.05
+INV-01036,2025-01-28,Quayside Supplies (sample),10.93
+INV-01037,2025-01-15,Cedar IT Services (sample),1830.15
+INV-01038,2025-09-16,Quayside Supplies (sample),13.67
+INV-01039,2025-03-30,Bluebird Couriers (sample),27.91
+INV-01040,2025-01-08,Summit Travel (sample),660.84
+INV-01041,2025-04-08,Oakline Repairs (sample),929.01
+INV-01042,2025-07-17,Cedar IT Services (sample),470.92
+INV-01043,2025-03-05,Bluebird Couriers (sample),18.72
+INV-01044,2025-05-03,Quayside Supplies (sample),56.75
+INV-01045,2025-06-30,Quayside Supplies (sample),173.52
+INV-01046,2025-08-19,Oakline Repairs (sample),113.91
+INV-01047,2025-11-07,Lantern Design (sample),3862.80
+INV-01048,2025-04-14,Harbour Catering (sample),2577.20
+INV-01049,2025-02-15,Bluebird Couriers (sample),43.22
+INV-01050,2025-02-03,Quayside Supplies (sample),405.22
+INV-01051,2025-08-05,Cedar IT Services (sample),1493.03
+INV-01052,2025-08-23,Cedar IT Services (sample),838.37
+INV-01053,2025-07-30,Northwind Paper (sample),127.04
+INV-01054,2025-02-22,Cedar IT Services (sample),854.09
+INV-01055,2025-10-15,Oakline Repairs (sample),181.75
+INV-01056,2025-10-11,Harbour Catering (sample),1913.39
+INV-01057,2025-05-28,Northwind Paper (sample),31.74
+INV-01058,2025-03-18,Oakline Repairs (sample),26.82
+INV-01059,2025-02-03,Lantern Design (sample),5232.81
+INV-01060,2025-02-14,Summit Travel (sample),3625.49
+INV-01061,2025-07-18,Lantern Design (sample),1284.26
+INV-01062,2025-04-18,Quayside Supplies (sample),48.42
+INV-01063,2025-05-06,Oakline Repairs (sample),451.26
+INV-01064,2025-06-06,Quayside Supplies (sample),71.96
+INV-01065,2025-03-20,Northwind Paper (sample),186.34
+INV-01066,2025-05-23,Harbour Catering (sample),124.49
+INV-01067,2025-12-26,Summit Travel (sample),2044.56
+INV-01068,2025-08-25,Summit Travel (sample),214.12
+INV-01069,2025-01-19,Harbour Catering (sample),67.09
+INV-01070,2025-10-23,Harbour Catering (sample),708.55
+INV-01071,2025-06-07,Oakline Repairs (sample),449.96
+INV-01072,2025-04-27,Northwind Paper (sample),55.87
+INV-01073,2025-05-01,Cedar IT Services (sample),1742.50
+INV-01074,2025-08-04,Northwind Paper (sample),63.24
+INV-01075,2025-02-02,Oakline Repairs (sample),251.69
+INV-01076,2025-12-24,Quayside Supplies (sample),135.75
+INV-01077,2025-05-07,Bluebird Couriers (sample),38.98
+INV-01078,2025-09-18,Bluebird Couriers (sample),29.39
+INV-01079,2025-01-11,Oakline Repairs (sample),266.32
+INV-01080,2025-09-16,Lantern Design (sample),1134.81
+INV-01081,2025-08-27,Northwind Paper (sample),353.90
+INV-01082,2025-12-08,Harbour Catering (sample),532.59
+INV-01083,2025-04-09,Quayside Supplies (sample),308.43
+INV-01084,2025-04-08,Quayside Supplies (sample),34.82
+INV-01085,2025-02-26,Quayside Supplies (sample),469.83
+INV-01086,2025-02-16,Northwind Paper (sample),198.72
+INV-01087,2025-08-14,Bluebird Couriers (sample),12.01
+INV-01088,2025-05-04,Harbour Catering (sample),239.64
+INV-01089,2025-01-14,Quayside Supplies (sample),103.21
+INV-01090,2025-01-02,Northwind Paper (sample),9000.00
+INV-01091,2025-10-06,Lantern Design (sample),666.15
+INV-01092,2025-06-16,Northwind Paper (sample),127.16
+INV-01093,2025-02-02,Bluebird Couriers (sample),71.37
+INV-01094,2025-08-20,Bluebird Couriers (sample),44.61
+INV-01095,2025-09-30,Northwind Paper (sample),155.61
+INV-01096,2025-08-12,Lantern Design (sample),610.08
+INV-01097,2025-02-06,Harbour Catering (sample),480.35
+INV-01098,2025-04-06,Quayside Supplies (sample),16.00
+INV-01099,2025-05-28,Quayside Supplies (sample),114.93
+INV-01100,2025-10-05,Summit Travel (sample),412.02
+INV-01101,2025-01-15,Summit Travel (sample),1500.48
+INV-01102,2025-11-25,Northwind Paper (sample),34.25
+INV-01103,2025-09-08,Lantern Design (sample),3741.29
+INV-01104,2025-12-28,Cedar IT Services (sample),1044.32
+INV-01105,2025-04-04,Lantern Design (sample),1061.88
+INV-01106,2025-06-20,Lantern Design (sample),633.70
+INV-01107,2025-12-22,Harbour Catering (sample),252.31
+INV-01108,2025-01-28,Lantern Design (sample),2373.93
+INV-01109,2025-09-28,Oakline Repairs (sample),567.03
+INV-01110,2025-10-25,Oakline Repairs (sample),609.44
+INV-01111,2025-06-13,Quayside Supplies (sample),335.62
+INV-01112,2025-10-30,Quayside Supplies (sample),46.00
+INV-01113,2025-10-26,Bluebird Couriers (sample),18.17
+INV-01114,2025-05-24,Harbour Catering (sample),241.46
+INV-01115,2025-11-20,Northwind Paper (sample),48.72
+INV-01116,2025-08-06,Summit Travel (sample),382.81
+INV-01117,2025-06-18,Cedar IT Services (sample),488.36
+INV-01118,2025-01-17,Summit Travel (sample),285.52
+INV-01119,2025-06-08,Northwind Paper (sample),130.10
+INV-01120,2025-07-21,Harbour Catering (sample),391.74
+INV-01121,2025-03-02,Oakline Repairs (sample),239.79
+INV-01122,2025-03-31,Northwind Paper (sample),96.35
+INV-01123,2025-03-29,Northwind Paper (sample),81.21
+INV-01124,2025-08-30,Cedar IT Services (sample),618.60
+INV-01125,2025-02-19,Quayside Supplies (sample),193.25
+INV-01126,2025-11-21,Oakline Repairs (sample),132.02
+INV-01127,2025-08-27,Oakline Repairs (sample),685.07
+INV-01128,2025-08-03,Harbour Catering (sample),574.58
+INV-01129,2025-06-11,Quayside Supplies (sample),27.13
+INV-01130,2025-06-08,Cedar IT Services (sample),611.76
+INV-01131,2025-11-21,Summit Travel (sample),34.56
+INV-01132,2025-10-13,Cedar IT Services (sample),909.92
+INV-01133,2025-04-15,Northwind Paper (sample),43.26
+INV-01134,2025-10-25,Bluebird Couriers (sample),46.25
+INV-01135,2025-09-05,Summit Travel (sample),2187.79
+INV-01136,2025-11-02,Oakline Repairs (sample),355.95
+INV-01137,2025-07-12,Bluebird Couriers (sample),122.89
+INV-01138,2025-01-15,Northwind Paper (sample),111.34
+INV-01139,2025-07-05,Oakline Repairs (sample),380.71
+INV-01140,2025-12-30,Northwind Paper (sample),96.84
+INV-01141,2025-01-01,Northwind Paper (sample),164.22
+INV-01142,2025-04-06,Oakline Repairs (sample),144.50
+INV-01143,2025-05-09,Northwind Paper (sample),609.09
+INV-01144,2025-01-30,Harbour Catering (sample),211.67
+INV-01145,2025-06-13,Quayside Supplies (sample),106.46
+INV-01146,2025-01-20,Lantern Design (sample),986.39
+INV-01147,2025-06-18,Harbour Catering (sample),149.33
+INV-01148,2025-08-29,Bluebird Couriers (sample),51.90
+INV-01149,2025-06-07,Cedar IT Services (sample),4522.08
+INV-01150,2025-03-15,Quayside Supplies (sample),161.73
+INV-01151,2025-10-03,Lantern Design (sample),701.21
+INV-01152,2025-05-21,Lantern Design (sample),766.24
+INV-01153,2025-09-14,Quayside Supplies (sample),751.09
+INV-01154,2025-11-03,Harbour Catering (sample),890.91
+INV-01155,2025-07-22,Bluebird Couriers (sample),19.58
+INV-01156,2025-03-31,Quayside Supplies (sample),45.05
+INV-01157,2025-02-28,Oakline Repairs (sample),402.46
+INV-01158,2025-11-29,Lantern Design (sample),1924.62
+INV-01159,2025-12-20,Quayside Supplies (sample),889.91
+INV-01160,2025-02-03,Harbour Catering (sample),228.23
+INV-01161,2025-06-29,Quayside Supplies (sample),208.44
+INV-01162,2025-07-12,Northwind Paper (sample),41.15
+INV-01163,2025-07-23,Quayside Supplies (sample),241.01
+INV-01164,2025-02-28,Bluebird Couriers (sample),66.39
+INV-01165,2025-05-19,Oakline Repairs (sample),4689.89
+INV-01166,2025-02-03,Summit Travel (sample),3289.95
+INV-01167,2025-04-09,Harbour Catering (sample),75.65
+INV-01168,2025-05-09,Summit Travel (sample),441.11
+INV-01169,2025-07-25,Harbour Catering (sample),252.20
+INV-01170,2025-08-11,Oakline Repairs (sample),1197.98
+INV-01171,2025-11-08,Quayside Supplies (sample),123.66
+INV-01172,2025-03-13,Northwind Paper (sample),279.72
+INV-01173,2025-10-08,Oakline Repairs (sample),636.71
+INV-01174,2025-03-17,Harbour Catering (sample),677.29
+INV-01175,2025-12-18,Lantern Design (sample),502.53
+INV-01176,2025-12-11,Oakline Repairs (sample),40.75
+INV-01177,2025-07-21,Oakline Repairs (sample),5683.84
+INV-01178,2025-12-13,Bluebird Couriers (sample),46.43
+INV-01179,2025-09-21,Quayside Supplies (sample),148.13
+INV-01180,2025-08-15,Harbour Catering (sample),434.18
+INV-01181,2025-11-14,Lantern Design (sample),467.91
+INV-01182,2025-05-27,Harbour Catering (sample),222.56
+INV-01183,2025-08-26,Cedar IT Services (sample),1528.38
+INV-01184,2025-11-19,Northwind Paper (sample),186.19
+INV-01185,2025-12-01,Oakline Repairs (sample),3205.62
+INV-01186,2025-07-23,Oakline Repairs (sample),809.26
+INV-01187,2025-07-01,Cedar IT Services (sample),380.41
+INV-01188,2025-07-16,Summit Travel (sample),1782.86
+INV-01189,2025-04-24,Oakline Repairs (sample),457.48
+INV-01190,2025-05-27,Bluebird Couriers (sample),150.05
+INV-01191,2025-06-03,Northwind Paper (sample),234.71
+INV-01192,2025-01-14,Oakline Repairs (sample),340.16
+INV-01193,2025-09-04,Summit Travel (sample),498.73
+INV-01194,2025-01-15,Cedar IT Services (sample),2066.14
+INV-01195,2025-04-16,Summit Travel (sample),152.00
+INV-01196,2025-06-18,Summit Travel (sample),1893.07
+INV-01197,2025-09-09,Lantern Design (sample),744.97
+INV-01198,2025-04-09,Oakline Repairs (sample),288.25
+INV-01199,2025-12-07,Bluebird Couriers (sample),36.00
+INV-01200,2025-12-09,Quayside Supplies (sample),336.97
+INV-00453,2025-11-13,Northwind Paper (sample),22.28
+INV-00038,2025-07-26,Northwind Paper (sample),403.34
+INV-00418,2025-02-22,Cedar IT Services (sample),2175.74
+INV-90000,2025-11-24,Oakline Repairs (sample),727.56
+INV-90001,2025-09-11,Summit Travel (sample),2914.42
+INV-90002,2025-08-25,Oakline Repairs (sample),30.82
